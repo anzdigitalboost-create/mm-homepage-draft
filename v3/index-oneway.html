@@ -723,15 +723,12 @@ addEventListener('keydown',e=>{if(e.key==='Escape')closeS();if((e.metaKey||e.ctr
 const enq=document.getElementById('enq');
 if(enq)enq.addEventListener('submit',e=>{e.preventDefault();if(!enq.reportValidity())return;enq.innerHTML='<div class="cl-done"><h3>Thank you.</h3><p>Your enquiry has been received. Our team will review it and follow up using the contact details you provided.</p></div>'});
 </script>
-<style>.cli-rows.step .cli{animation:none}</style>
-<script>
-/* Option C: all three rows step one logo to the left at the same moment; hovering any row pauses all */
-(()=>{const box=document.querySelector('.cli-rows');if(!box||matchMedia('(prefers-reduced-motion:reduce)').matches)return;box.classList.add('step');
-const rows=[...box.querySelectorAll('.cli')].map(ul=>({ul,n:ul.children.length/2,i:0}));let hold=false;
-box.addEventListener('mouseenter',()=>hold=true);box.addEventListener('mouseleave',()=>hold=false);
-setInterval(()=>{if(hold||document.hidden)return;rows.forEach(r=>{const ul=r.ul,w=ul.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(ul).columnGap||0);r.i++;
-  ul.style.transition='transform .75s cubic-bezier(.65,0,.35,1)';ul.style.transform='translateX('+(-w*r.i)+'px)';
-  if(r.i>=r.n)setTimeout(()=>{ul.style.transition='none';r.i=0;ul.style.transform='translateX(0)'},800)})},2200)})();
-</script>
+<style>
+/* Option C: all three rows glide left together at the same speed (duration scales with logo count, so columns stay aligned) */
+.cli-rows .cli-row .cli{animation-direction:normal}
+.cli-rows .cli-row.r1 .cli{animation-duration:66s}
+.cli-rows .cli-row.r2 .cli,.cli-rows .cli-row.r3 .cli{animation-duration:60.5s}
+.cli-rows:hover .cli{animation-play-state:paused}
+</style>
 </body>
 </html>
