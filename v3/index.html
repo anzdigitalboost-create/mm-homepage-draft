@@ -9,11 +9,8 @@
 <meta property="og:description" content="Cross-cultural marketing bridging New Zealand and China since 2009.">
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="zh-Hans" href="zh.html">
-<link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/v3/fonts/general-sans-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/v3/fonts/general-sans-500.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'General Sans';src:url('../assets/v3/fonts/general-sans-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'General Sans';src:url('../assets/v3/fonts/general-sans-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:'General Sans';src:url('../assets/v3/fonts/general-sans-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}</style>
+
 <style>
 :root{
   --white:#fff; --bg:#fafaf8; --soft:#f2f1ee; --ink:#0e0e10; --ink-2:#3a3a40; --muted:#77777f; --line:rgba(14,14,16,.1);
@@ -401,7 +398,7 @@ body.menu-open header .logo img{filter:invert(1)}
 @media (max-width:760px){.cli-rows{gap:10px}.cli{gap:10px}.cli li{width:118px;border-radius:12px}@keyframes cliMove{to{transform:translateX(calc(-50% - 5px))}}.cn-logos.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cn-list{grid-template-columns:1fr;margin-top:22px}.cn-txt{margin-top:14px}}
 @media (max-width:760px){.sec-top{row-gap:16px}}
 </style>
-<style>.draft a{color:#fff;opacity:.5;margin-left:10px;text-decoration:none;letter-spacing:.08em}.draft a:hover{opacity:.85}.draft a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:3px}</style></head>
+</head>
 <body>
 
 <header id="hdr">
@@ -420,9 +417,9 @@ body.menu-open header .logo img{filter:invert(1)}
 <main>
 <!-- HERO: Auckland film loop -->
 <section class="hero" aria-label="Introduction">
-  <video muted playsinline preload="auto" data-label="Waitematā Harbour · City of Sails"><source src="https://videos.pexels.com/video-files/20791387/20791387-hd_1920_1080_60fps.mp4" type="video/mp4"></video>
+  <video muted playsinline preload="auto" data-label="Waitematā Harbour · City of Sails"><source src="https://videos.pexels.com/video-files/20791387/20791387-hd_1280_720_60fps.mp4" type="video/mp4"></video>
   <video muted playsinline preload="none" data-label="Auckland CBD · Sky Tower"><source src="https://videos.pexels.com/video-files/30833643/13185804_1920_1080_24fps.mp4" type="video/mp4"></video>
-  <video muted playsinline preload="none" data-label="Tāmaki River · Dusk"><source src="https://videos.pexels.com/video-files/20761227/20761227-hd_1280_720_60fps.mp4" type="video/mp4"></video>
+  <video muted playsinline preload="none" data-label="Tāmaki River · Dusk"><source src="https://videos.pexels.com/video-files/20761227/20761227-sd_960_540_30fps.mp4" type="video/mp4"></video>
   <div class="shade"></div>
   <div class="wrap hero-in">
     <div class="kicker up u1" style="color:rgba(255,255,255,.75);margin-bottom:22px">Cross-Cultural Marketing · Auckland</div>
@@ -589,7 +586,7 @@ body.menu-open header .logo img{filter:invert(1)}
   </div>
 </div>
 
-<div class="draft">v3 · Clients:<a href="index-grid.html">A All</a><a href="index.html" aria-current="page">B Alternate</a><a href="index-oneway.html">C One way</a></div>
+<div class="draft">Homepage v3 · draft · EN</div>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -723,5 +720,12 @@ addEventListener('keydown',e=>{if(e.key==='Escape')closeS();if((e.metaKey||e.ctr
 const enq=document.getElementById('enq');
 if(enq)enq.addEventListener('submit',e=>{e.preventDefault();if(!enq.reportValidity())return;enq.innerHTML='<div class="cl-done"><h3>Thank you.</h3><p>Your enquiry has been received. Our team will review it and follow up using the contact details you provided.</p></div>'});
 </script>
+<style>
+/* Option C: all three rows glide left together at the same speed (duration scales with logo count, so columns stay aligned) */
+.cli-rows .cli-row .cli{animation-direction:normal}
+.cli-rows .cli-row.r1 .cli{animation-duration:66s}
+.cli-rows .cli-row.r2 .cli,.cli-rows .cli-row.r3 .cli{animation-duration:60.5s}
+.cli-rows:hover .cli{animation-play-state:paused}
+</style>
 </body>
 </html>
