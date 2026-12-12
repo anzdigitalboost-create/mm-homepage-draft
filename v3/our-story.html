@@ -380,7 +380,24 @@ body.menu-open header .logo img{filter:invert(1)}
 .cn-list li:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(154,79,159,.5)}
 .cn-txt{grid-area:lg;font-size:18px;color:var(--ink-2);max-width:460px}
 .cli-sec{background:#fff}
-.cli{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.band{position:relative;background:linear-gradient(90deg,#f7f1f8,#fdf5f8 50%,#f6f2fb)}
+.band::before,.band::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,rgba(154,79,159,0),rgba(154,79,159,.28),rgba(226,115,159,0))}
+.band::before{top:0}.band::after{bottom:0}
+.band-in{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);padding:clamp(34px,4vw,52px) 0}
+.band-in li{display:flex;align-items:baseline;justify-content:center;gap:14px;padding:6px 20px;text-align:left}
+.band-in li+li{border-left:1px solid rgba(154,79,159,.18)}
+.band-in b{font-weight:500;font-size:clamp(30px,3vw,44px);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.band-in span{font-size:14px;color:var(--muted);line-height:1.35;max-width:150px}
+@media (max-width:760px){.band-in{grid-template-columns:1fr;padding:22px 0}.band-in li{justify-content:flex-start;padding:14px 0}.band-in li+li{border-left:0;border-top:1px solid rgba(154,79,159,.14)}.band-in span{max-width:none}}
+.cli-rows{display:grid;gap:14px;margin-top:clamp(36px,4vw,56px);-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.cli-row{overflow:hidden}
+.cli{list-style:none;display:flex;gap:14px;width:max-content;padding:6px 0 10px;animation:cliMove 70s linear infinite}
+.cli-row.r2 .cli{animation-direction:reverse;animation-duration:62s}
+.cli-row.r3 .cli{animation-duration:66s}
+.cli-row:hover .cli{animation-play-state:paused}
+.cli li{flex:none;width:clamp(150px,13vw,200px);margin-right:0}
+@keyframes cliMove{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 7px))}}
+@media (prefers-reduced-motion:reduce){.cli{animation:none}.cli-row{overflow-x:auto}}
 .cli li{position:relative;aspect-ratio:3/2;display:grid;place-items:center;border-radius:14px;background:#fff;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s}
 .cli li::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:var(--g-light);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .5s}
 .cli img{width:60%;height:auto;max-height:62%;object-fit:contain;transition:transform .6s var(--ease)}
@@ -389,8 +406,8 @@ body.menu-open header .logo img{filter:invert(1)}
 .cli li:hover img{transform:scale(1.06)}
 .closing{background:#f4ecf4}
 .closing .cl-form{background:#fff}
-@media (max-width:1100px){.cli{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media (max-width:760px){.cli{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.cn-logos.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cn-list{grid-template-columns:1fr;margin-top:22px}.cn-txt{margin-top:14px}}
+
+@media (max-width:760px){.cli-rows{gap:10px}.cli{gap:10px}.cli li{width:118px;border-radius:12px}@keyframes cliMove{to{transform:translateX(calc(-50% - 5px))}}.cn-logos.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cn-list{grid-template-columns:1fr;margin-top:22px}.cn-txt{margin-top:14px}}
 @media (max-width:760px){.sec-top{row-gap:16px}}
 
 /* our story */
@@ -589,7 +606,7 @@ $$('.rv,.rise,.statement').forEach(el=>io.observe(el));
 
 /* header */
 const hdr=$('#hdr'),dr=$('#drawer');let ly=0;
-function onScroll(){const y=scrollY;hdr.classList.toggle('solid',y>innerHeight*.75);hdr.classList.toggle('hide',y>ly&&y>innerHeight&&!dr.classList.contains('open'));ly=y}
+function onScroll(){const y=scrollY;hdr.classList.toggle('solid',y>8);hdr.classList.toggle('hide',y>ly&&y>innerHeight&&!dr.classList.contains('open'));ly=y}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 $('#burger').onclick=()=>{dr.classList.toggle('open');document.body.classList.toggle('menu-open',dr.classList.contains('open'))};
 $('#yr').textContent=new Date().getFullYear();
