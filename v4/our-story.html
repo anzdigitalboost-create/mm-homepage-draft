@@ -459,43 +459,43 @@ body.menu-open header .logo img{filter:invert(1)}
 @media (max-width:760px){.sec-top{row-gap:16px}}
 
 /* v4 inner-page hero: big title + sub on white, then one wide, ungraded photo band */
-.phero{background:#fff;color:var(--ink);padding:clamp(140px,12vw,184px) 0 0}
-.phero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(28px,5vw,90px);padding-bottom:clamp(40px,4.4vw,68px)}
-.phero h1{font-weight:500;font-size:clamp(64px,9.4vw,150px);line-height:.9;letter-spacing:-.05em;white-space:nowrap}
+.phero{background:#fff;color:var(--ink);padding:clamp(128px,10vw,156px) 0 0}
+.phero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(28px,5vw,90px);padding-bottom:clamp(32px,3vw,48px)}
+.phero h1{font-weight:500;font-size:clamp(40px,4.4vw,72px);line-height:1.04;letter-spacing:-.028em;white-space:nowrap}
 .phero-r{max-width:480px;padding-bottom:.6vw}
-.phero-sub{font-size:clamp(21px,2vw,30px);line-height:1.2;letter-spacing:-.02em;font-weight:500}
+.phero-sub{font-size:clamp(18px,1.5vw,22px);line-height:1.2;letter-spacing:-.02em;font-weight:500}
 .phero-meta{display:flex;flex-wrap:nowrap;white-space:nowrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .phero-meta span+span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#9a4f9f;vertical-align:middle;margin:0 12px}
-.phero-v{margin:0;height:clamp(300px,46vw,640px);overflow:hidden;background:#e9eef2}
+.phero-v{margin:0 auto;max-width:calc(var(--max) - 2*var(--gut));width:calc(100% - 2*var(--gut));border-radius:20px;height:clamp(170px,18vw,280px);overflow:hidden;background:#e9eef2}
 .phero-v img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 2.6s var(--ease)}
 .phero-v.in img{transform:scale(1)}
-@media (max-width:900px){.phero{padding-top:118px}.phero-top{flex-direction:column;align-items:flex-start;gap:18px}.phero h1{font-size:clamp(54px,15vw,88px)}.phero-v{height:auto;aspect-ratio:4/3}.phero-meta{flex-wrap:wrap;white-space:normal;row-gap:6px;font-size:10.5px;letter-spacing:.05em}.phero-meta span+span::before{margin:0 8px}}
+@media (max-width:900px){.phero{padding-top:118px}.phero-top{flex-direction:column;align-items:flex-start;gap:18px}.phero h1{font-size:clamp(38px,11vw,52px)}.phero-v{height:auto;aspect-ratio:2/1;border-radius:16px}.phero-meta{flex-wrap:wrap;white-space:normal;row-gap:6px;font-size:10.5px;letter-spacing:.05em}.phero-meta span+span::before{margin:0 8px}}
 /* shared section label: number + name, clearly visible */
 .sx-k{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
 .sx-k .sx-n{background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.04em}
 .sx-k::after{content:"";width:56px;height:1px;background:currentColor;opacity:.35}
 .dark .sx-k{color:#fff}.dark .sx-k .sx-n{background-image:var(--g-dark)}
 
-.who2{background:#fff;padding-top:clamp(80px,8vw,130px)}
-.who-lead{margin-top:clamp(28px,3vw,44px);max-width:1080px;font-size:clamp(30px,3.7vw,60px);line-height:1.1;letter-spacing:-.032em;font-weight:500}
-.who-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,72px);margin-top:clamp(44px,5vw,72px);margin-left:auto;max-width:980px;font-size:17.5px;line-height:1.65;color:var(--ink-2)}
-.who-facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:clamp(56px,6vw,96px)}
+.who2{background:#fff;padding-top:clamp(64px,6vw,96px)}
+.who-lead{margin-top:clamp(22px,2.4vw,32px);max-width:960px;font-size:clamp(24px,2.3vw,34px);line-height:1.25;letter-spacing:-.02em;font-weight:500}
+.who-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,72px);margin-top:clamp(32px,3.4vw,48px);margin-left:auto;max-width:980px;font-size:17.5px;line-height:1.65;color:var(--ink-2)}
+.who-facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:clamp(44px,4.4vw,64px)}
 .who-facts li{padding-top:22px;border-top:1px solid var(--ink)}
 .who-lead .gt{padding-right:0}
-.who-facts b{display:block;font-size:clamp(34px,3.4vw,52px);line-height:1;letter-spacing:-.035em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.who-facts b{display:block;font-size:clamp(26px,2.4vw,36px);line-height:1;letter-spacing:-.035em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
 .who-facts span{display:block;margin-top:12px;font-size:15px;line-height:1.45;color:var(--muted);max-width:26ch}
-.belief2{position:relative;overflow:hidden;background:#0e0e10;padding:clamp(96px,10vw,160px) 0}
+.belief2{position:relative;overflow:hidden;background:#0e0e10;padding:clamp(72px,7vw,112px) 0}
 .belief2::before{content:"";position:absolute;right:-18vw;bottom:-30vw;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(closest-side,rgba(194,106,170,.28),rgba(148,120,220,.12) 55%,transparent);pointer-events:none}
 .belief2 .wrap{position:relative}
-.bl-h{margin-top:clamp(28px,3vw,44px);font-size:clamp(52px,8vw,128px);line-height:.95;letter-spacing:-.045em;font-weight:500}
-.bl-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);margin-top:clamp(56px,6vw,96px);padding-top:clamp(40px,4vw,56px);border-top:1px solid rgba(255,255,255,.14)}
+.bl-h{margin-top:clamp(20px,2vw,28px);font-size:clamp(32px,3.4vw,56px);line-height:1.08;letter-spacing:-.018em;font-weight:500}
+.bl-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);margin-top:clamp(36px,3.6vw,52px);padding-top:clamp(32px,3.2vw,44px);border-top:1px solid rgba(255,255,255,.14)}
 .bl-q{margin:0}
-.bl-q blockquote{font-size:clamp(24px,2.4vw,36px);line-height:1.28;letter-spacing:-.02em;font-weight:500;color:rgba(255,255,255,.92)}
+.bl-q blockquote{font-size:clamp(21px,1.8vw,28px);line-height:1.28;letter-spacing:-.02em;font-weight:500;color:rgba(255,255,255,.92)}
 .bl-q figcaption{margin-top:26px;font-size:15px;font-weight:500}
 .bl-q figcaption span{display:block;margin-top:3px;font-weight:400;font-size:13.5px;color:rgba(255,255,255,.5)}
 .bl-p{font-size:17.5px;line-height:1.6;color:rgba(255,255,255,.72)}
 .bl-p ol{list-style:none;padding:0;margin:22px 0 24px}
-.bl-p li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:clamp(19px,1.6vw,23px);letter-spacing:-.01em;color:#fff;font-weight:500}
+.bl-p li{display:flex;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:clamp(17px,1.35vw,20px);letter-spacing:-.01em;color:#fff;font-weight:500}
 .bl-p li span{font-size:13px;letter-spacing:.08em;background:var(--g-dark);-webkit-background-clip:text;background-clip:text;color:transparent}
 .bl-end{color:rgba(255,255,255,.72)}
 @media (max-width:900px){.who-cols,.bl-g{grid-template-columns:1fr}.who-facts{grid-template-columns:1fr;gap:0}.who-facts li{padding:18px 0 22px}.who-facts span{margin-top:8px}}
@@ -522,7 +522,7 @@ body.menu-open header .logo img{filter:invert(1)}
     <h1 class="rise">Our Story</h1>
     <div class="phero-r"><p class="phero-sub rise">Built on Trust.<br>Driven by <span class="gt">Possibilities.</span></p></div>
   </div>
-  <figure class="phero-v rv"><img src="../assets/v4/build-street.jpg" alt="New two-storey homes clad in James Hardie weatherboards on a sunny Auckland street"></figure>
+  <figure class="phero-v rv"><img src="../assets/v4/build-gable.jpg" alt="Gable of a new Auckland home with dark weatherboard cladding against a clear blue sky" style="object-position:50% 12%"></figure>
 </section>
 
 <section class="sec who2">
@@ -544,7 +544,7 @@ body.menu-open header .logo img{filter:invert(1)}
 <section class="belief2 dark" id="belief">
   <div class="wrap">
     <div class="sx-k rv"><span class="sx-n">02</span>Our Belief</div>
-    <h2 class="bl-h rise">Trust Creates<br><span class="gt">Possibilities.</span></h2>
+    <h2 class="bl-h rise">Trust Creates <span class="gt">Possibilities.</span></h2>
     <div class="bl-g">
       <figure class="bl-q rv d1"><blockquote>“The true value of a brand lies in the trust it earns. And trust is where possibilities begin.”</blockquote><figcaption>Pauline Gao<span>Founder &amp; Managing Director, MultiMarketing</span></figcaption></figure>
       <div class="bl-p">
