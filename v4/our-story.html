@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Story | MultiMarketing | Cross-Cultural Marketing Agency in Auckland</title>
 <meta name="description" content="MultiMarketing connects New Zealand and Chinese-speaking markets through cross-cultural brand strategy, communications, market entry and events. Auckland, since 2009.">
@@ -457,41 +458,47 @@ body.menu-open header .logo img{filter:invert(1)}
 @media (max-width:760px){.cli-rows{gap:10px}.cli{gap:10px}.cli li{width:118px;border-radius:12px}@keyframes cliMove{to{transform:translateX(calc(-50% - 5px))}}.cn-logos.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cn-list{grid-template-columns:1fr;margin-top:22px}.cn-txt{margin-top:14px}}
 @media (max-width:760px){.sec-top{row-gap:16px}}
 
-/* v4 inner-page hero: page title + sub-heading + Auckland visual */
-.phero{background:linear-gradient(180deg,#f1ecf5 0%,#f8f5f9 70%,#fff 100%);color:var(--ink);padding:clamp(140px,13vw,190px) 0 clamp(56px,6vw,96px);overflow:hidden}
-.phero-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(36px,5vw,90px);align-items:center}
-.phero h1{font-weight:500;font-size:clamp(56px,7.4vw,124px);line-height:.98;letter-spacing:-.035em}
-.phero-sub{margin-top:26px;font-size:clamp(24px,2.5vw,38px);line-height:1.18;letter-spacing:-.02em;font-weight:500;max-width:17ch}
-.phero-txt{margin-top:24px;font-size:18px;color:var(--ink-2);max-width:520px}
-.phero-v{position:relative;margin:0;border-radius:30px;aspect-ratio:5/4;box-shadow:0 30px 60px -30px rgba(49,39,131,.35)}
-.phero-v .im{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:#dcd6e6}
-.phero-v img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.8s var(--ease)}
+/* v4 inner-page hero: big title + sub on white, then one wide, ungraded photo band */
+.phero{background:#fff;color:var(--ink);padding:clamp(140px,12vw,184px) 0 0}
+.phero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(28px,5vw,90px);padding-bottom:clamp(40px,4.4vw,68px)}
+.phero h1{font-weight:500;font-size:clamp(64px,9.4vw,150px);line-height:.9;letter-spacing:-.05em;white-space:nowrap}
+.phero-r{max-width:480px;padding-bottom:.6vw}
+.phero-sub{font-size:clamp(21px,2vw,30px);line-height:1.2;letter-spacing:-.02em;font-weight:500}
+.phero-meta{display:flex;flex-wrap:nowrap;white-space:nowrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.phero-meta span+span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#9a4f9f;vertical-align:middle;margin:0 12px}
+.phero-v{margin:0;height:clamp(300px,46vw,640px);overflow:hidden;background:#e9eef2}
+.phero-v img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 2.6s var(--ease)}
 .phero-v.in img{transform:scale(1)}
-.phero-v::after{content:"";position:absolute;inset:auto -14px -14px auto;width:46%;height:46%;border-radius:30px;background:var(--g-light);z-index:-1;opacity:.85}
-.phero-v .chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:#fff;color:var(--ink);font-size:14px;font-weight:500;box-shadow:0 14px 30px -14px rgba(14,14,16,.35);white-space:nowrap;animation:chipF 6s ease-in-out infinite}
-.phero-v .chip b{font-family:var(--serif);font-weight:500;font-size:20px;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
-.phero-v .chip.dk{background:#141318;color:#fff}
-.phero-v .c1{left:-26px;top:12%}.phero-v .c2{right:-20px;top:46%;animation-delay:-2s}.phero-v .c3{left:12%;bottom:-20px;animation-delay:-4s}
-@keyframes chipF{50%{transform:translateY(-6px)}}
-@media (prefers-reduced-motion:reduce){.phero-v .chip{animation:none}}
-@media (max-width:900px){.phero-g{grid-template-columns:1fr}.phero-v{aspect-ratio:4/3;margin:0 10px}.phero-v .c1{left:-10px}.phero-v .c2{right:-8px}}
-@media (max-width:760px){.phero{padding-top:120px}.phero-v .chip{font-size:12.5px;padding:9px 14px}.phero-v .chip b{font-size:16px}}
+@media (max-width:900px){.phero{padding-top:118px}.phero-top{flex-direction:column;align-items:flex-start;gap:18px}.phero h1{font-size:clamp(54px,15vw,88px)}.phero-v{height:auto;aspect-ratio:4/3}.phero-meta{flex-wrap:wrap;white-space:normal;row-gap:6px;font-size:10.5px;letter-spacing:.05em}.phero-meta span+span::before{margin:0 8px}}
+/* shared section label: number + name, clearly visible */
+.sx-k{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.sx-k .sx-n{background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.04em}
+.sx-k::after{content:"";width:56px;height:1px;background:currentColor;opacity:.35}
+.dark .sx-k{color:#fff}.dark .sx-k .sx-n{background-image:var(--g-dark)}
 
-.belief-g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
-.belief-v{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:end}
-.bp-ph{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:#2a2830}
-.bp-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
-.bp-ph figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:14px;background:rgba(14,14,16,.78);font-size:14px;font-weight:500;line-height:1.3}
-.bp-ph figcaption span{display:block;font-size:11.5px;font-weight:400;color:rgba(255,255,255,.6)}
-.bvals{display:grid;gap:12px}
-.bvals li{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);transition:border-color .4s,background .4s}
-.bvals li:hover{border-color:rgba(238,134,181,.45);background:rgba(255,255,255,.06)}
-.bvals .bi{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--g-dark);color:#fff}
-.bvals .bi svg{width:21px;height:21px}
-.bvals h3{font-size:16px;font-weight:500}
-.bvals p{margin-top:3px;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.62)}
-@media (max-width:1100px){.belief-g{grid-template-columns:1fr}.belief-v{max-width:640px}}
-@media (max-width:560px){.belief-v{grid-template-columns:1fr}.bp-ph{aspect-ratio:4/3}.bp-ph img{object-position:50% 18%}}
+.who2{background:#fff;padding-top:clamp(80px,8vw,130px)}
+.who-lead{margin-top:clamp(28px,3vw,44px);max-width:1080px;font-size:clamp(30px,3.7vw,60px);line-height:1.1;letter-spacing:-.032em;font-weight:500}
+.who-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,72px);margin-top:clamp(44px,5vw,72px);margin-left:auto;max-width:980px;font-size:17.5px;line-height:1.65;color:var(--ink-2)}
+.who-facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:clamp(56px,6vw,96px)}
+.who-facts li{padding-top:22px;border-top:1px solid var(--ink)}
+.who-lead .gt{padding-right:0}
+.who-facts b{display:block;font-size:clamp(34px,3.4vw,52px);line-height:1;letter-spacing:-.035em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.who-facts span{display:block;margin-top:12px;font-size:15px;line-height:1.45;color:var(--muted);max-width:26ch}
+.belief2{position:relative;overflow:hidden;background:#0e0e10;padding:clamp(96px,10vw,160px) 0}
+.belief2::before{content:"";position:absolute;right:-18vw;bottom:-30vw;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(closest-side,rgba(194,106,170,.28),rgba(148,120,220,.12) 55%,transparent);pointer-events:none}
+.belief2 .wrap{position:relative}
+.bl-h{margin-top:clamp(28px,3vw,44px);font-size:clamp(52px,8vw,128px);line-height:.95;letter-spacing:-.045em;font-weight:500}
+.bl-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);margin-top:clamp(56px,6vw,96px);padding-top:clamp(40px,4vw,56px);border-top:1px solid rgba(255,255,255,.14)}
+.bl-q{margin:0}
+.bl-q blockquote{font-size:clamp(24px,2.4vw,36px);line-height:1.28;letter-spacing:-.02em;font-weight:500;color:rgba(255,255,255,.92)}
+.bl-q figcaption{margin-top:26px;font-size:15px;font-weight:500}
+.bl-q figcaption span{display:block;margin-top:3px;font-weight:400;font-size:13.5px;color:rgba(255,255,255,.5)}
+.bl-p{font-size:17.5px;line-height:1.6;color:rgba(255,255,255,.72)}
+.bl-p ol{list-style:none;padding:0;margin:22px 0 24px}
+.bl-p li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:clamp(19px,1.6vw,23px);letter-spacing:-.01em;color:#fff;font-weight:500}
+.bl-p li span{font-size:13px;letter-spacing:.08em;background:var(--g-dark);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bl-end{color:rgba(255,255,255,.72)}
+@media (max-width:900px){.who-cols,.bl-g{grid-template-columns:1fr}.who-facts{grid-template-columns:1fr;gap:0}.who-facts li{padding:18px 0 22px}.who-facts span{margin-top:8px}}
 </style>
 </head>
 <body>
@@ -511,42 +518,51 @@ body.menu-open header .logo img{filter:invert(1)}
 
 <main>
 <section class="phero">
-  <div class="wrap phero-g">
-    <div>
-      <h1 class="rise">Our Story</h1>
-      <p class="phero-sub rise">Built on Trust. Driven by <span class="it gt">Possibilities.</span></p>
-    </div>
-    <figure class="phero-v rv d1"><div class="im"><img src="../assets/v4/cbd-b.jpg" alt="Auckland city skyline and the Sky Tower across the Waitematā Harbour"></div><span class="chip c1"><b>2009</b> Founded in Auckland</span><span class="chip c2 dk">Auckland ⇄ China</span><span class="chip c3"><b>EN</b> · 中文 Bilingual team</span></figure>
+  <div class="wrap phero-top">
+    <h1 class="rise">Our Story</h1>
+    <div class="phero-r"><p class="phero-sub rise">Built on Trust.<br>Driven by <span class="gt">Possibilities.</span></p></div>
   </div>
+  <figure class="phero-v rv"><img src="../assets/v4/build-street.jpg" alt="New two-storey homes clad in James Hardie weatherboards on a sunny Auckland street"></figure>
 </section>
 
-<section class="sec who">
-  <div class="wrap who-grid">
-    <div class="kicker rv">Who We Are</div>
-    <div class="who-txt">
-      <p class="rv">Since 2009, we’ve helped brands connect across cultures, making their message meaningful to the people they want to reach.</p>
-      <p class="rv d1">With roots and business connections in both China and New Zealand, we understand how language, values and local expectations shape the way people respond to a brand. We turn that understanding into culturally relevant stories, content and campaigns.</p>
-      <p class="rv d2">From helping Kiwi businesses engage Chinese-speaking communities to supporting overseas brands in New Zealand, we bring cross-cultural communications, brand strategy and hands-on delivery together to turn insight into action.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec belief-sec">
+<section class="sec who2">
   <div class="wrap">
-    <div class="belief dark"><div class="belief-g"><div>
-      <div class="kicker rv">Our Belief</div>
-      <h2 class="h2 rise" style="margin-top:18px">Trust Creates <span class="it gt">Possibilities.</span></h2>
-      <blockquote class="rv d1"><p>“The true value of a brand lies in the trust it earns. And trust is where possibilities begin.”</p><cite>Pauline Gao, Founder &amp; Managing Director, MultiMarketing</cite></blockquote>
-      <p class="belief-p rv d2">We believe lasting partnerships begin with understanding. We listen before recommending, respect cultural context and stay clear about responsibilities. Trust grows as we follow through on the work we agree to deliver.</p>
+    <div class="sx-k rv"><span class="sx-n">01</span>Who We Are</div>
+    <p class="who-lead rise">Since 2009, we’ve helped brands <span class="gt">connect across cultures</span>, making their message meaningful to the people they want to reach.</p>
+    <div class="who-cols">
+      <p class="rv">With roots and business connections in both China and New Zealand, we understand how language, values and local expectations shape the way people respond to a brand. We turn that understanding into culturally relevant stories, content and campaigns.</p>
+      <p class="rv d1">From helping Kiwi businesses engage Chinese-speaking communities to supporting overseas brands in New Zealand, we bring cross-cultural communications, brand strategy and hands-on delivery together to turn insight into action.</p>
     </div>
-      <aside class="belief-v"><figure class="bp-ph rv"><img src="../assets/v3/team/pauline.jpg" alt="Pauline Gao, Founder and Managing Director" loading="lazy"><figcaption>Pauline Gao<span>Founder &amp; Managing Director</span></figcaption></figure><ul class="bvals"><li class="rv d1"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4 4v-4h0A2 2 0 0 1 4 14Z"/><path d="M8.5 9.5h7M8.5 12.5h4"/></svg></span><div><h3>Listen first</h3><p>We understand before we recommend.</p></div></li><li class="rv d2"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.6 2.6 14.4 0 17M12 3.5c-2.6 2.6-2.6 14.4 0 17"/></svg></span><div><h3>Respect context</h3><p>Culture shapes how every message lands.</p></div></li><li class="rv d3"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 19 6.5v5.2c0 4.3-3 7.6-7 8.8-4-1.2-7-4.5-7-8.8V6.5Z"/><path d="m8.8 12 2.3 2.3 4.3-4.6"/></svg></span><div><h3>Follow through</h3><p>Clear responsibilities, work delivered.</p></div></li></ul></aside>
-    </div></div>
+    <ul class="who-facts">
+      <li class="rv"><b>Since 2009</b><span>Helping brands connect across cultures</span></li>
+      <li class="rv d1"><b>NZ ⇄ China</b><span>Roots and business connections in both markets</span></li>
+      <li class="rv d2"><b>EN · 中文</b><span>Culturally relevant stories, content and campaigns</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="belief2 dark" id="belief">
+  <div class="wrap">
+    <div class="sx-k rv"><span class="sx-n">02</span>Our Belief</div>
+    <h2 class="bl-h rise">Trust Creates<br><span class="gt">Possibilities.</span></h2>
+    <div class="bl-g">
+      <figure class="bl-q rv d1"><blockquote>“The true value of a brand lies in the trust it earns. And trust is where possibilities begin.”</blockquote><figcaption>Pauline Gao<span>Founder &amp; Managing Director, MultiMarketing</span></figcaption></figure>
+      <div class="bl-p">
+        <p class="rv">We believe lasting partnerships begin with understanding.</p>
+        <ol>
+          <li class="rv"><span>01</span>We listen before recommending.</li>
+          <li class="rv d1"><span>02</span>We respect cultural context.</li>
+          <li class="rv d2"><span>03</span>We stay clear about responsibilities.</li>
+        </ol>
+        <p class="bl-end rv">Trust grows as we follow through on the work we agree to deliver.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="sec team-pg" id="people">
   <div class="wrap">
-    <div class="sec-top"><div><div class="kicker rv">Our People</div><h2 class="h2 rise" style="margin-top:18px">The People Behind Every <span class="it gt">Connection</span></h2></div><p class="rv d1">A bilingual team in Auckland, working across strategy, account management, content, design and events.</p></div>
+    <div class="sec-top"><div><div class="sx-k rv"><span class="sx-n">03</span>Our People</div><h2 class="h2 rise" style="margin-top:18px">The People Behind Every <span class="it gt">Connection</span></h2></div><p class="rv d1">A bilingual team in Auckland, working across strategy, account management, content, design and events.</p></div>
     <ul class="crew">
       <li class="pp rv"><div class="ph"><img src="../assets/v3/team/pauline.jpg" alt="Pauline Gao" loading="lazy" style="object-position:50% 12%"></div><h3>Pauline Gao</h3><span class="role">Founder &amp; Managing Director</span><a class="em" href="mailto:pauline@multimarketing.co.nz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>pauline@multimarketing.co.nz</a><div class="bio" id="bio0"><div class="bio-in"><p>Pauline Gao is the Founder and Managing Director of MultiMarketing and Founder and Publisher of YIJU New Zealand. With over 17 years of entrepreneurial and brand-building experience, she specialises in brand strategy, cross-cultural marketing and market development, with deep expertise across New Zealand’s property, construction and wider business sectors.</p><p>Combining commercial insight, strategic thinking and established industry relationships, Pauline helps businesses build trusted brands, strengthen their market presence and unlock new opportunities across New Zealand and China. Her approach is guided by a fundamental belief: trust is the foundation of brand value and the starting point for new possibilities.</p></div></div><button class="more" type="button" aria-expanded="false" aria-controls="bio0"><span>Read full bio</span><i aria-hidden="true"></i></button></li>
       <li class="pp rv d1"><div class="ph"><img src="../assets/v3/team/pat.jpg" alt="Patrick English" loading="lazy" style="object-position:50% 20%"></div><h3>Patrick English</h3><span class="role">CEO</span><a class="em" href="mailto:pat@multimarketing.co.nz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>pat@multimarketing.co.nz</a><div class="bio" id="bio1"><div class="bio-in"><p>Patrick English is Chief Executive of MultiMarketing and YIJU. He brings over 30 years’ experience in trade and government relations and served as New Zealand’s Consul-General in Guangzhou and founding Executive Director of the NZ China Council. He leads NZCBIA’s construction sector report programme and annual trade missions to China.</p></div></div><button class="more" type="button" aria-expanded="false" aria-controls="bio1"><span>Read full bio</span><i aria-hidden="true"></i></button></li>
@@ -566,7 +582,7 @@ body.menu-open header .logo img{filter:invert(1)}
 
 <section class="sec how-sec">
   <div class="wrap">
-    <div class="sec-top"><div><div class="kicker rv">How We Work</div><h2 class="h2 rise" style="margin-top:18px">Four Steps, <span class="it gt">Every Time</span></h2></div></div>
+    <div class="sec-top"><div><div class="sx-k rv"><span class="sx-n">04</span>How We Work</div><h2 class="h2 rise" style="margin-top:18px">Four Steps, <span class="it gt">Every Time</span></h2></div></div>
     <ol class="how"><li class="rv"><span class="n">01</span><h3>Understand</h3><p>Start with your objectives, audience and current position.</p></li><li class="rv d1"><span class="n">02</span><h3>Plan</h3><p>Agree the scope, responsibilities and measures.</p></li><li class="rv d2"><span class="n">03</span><h3>Deliver</h3><p>Coordinate the content, channels and people involved.</p></li><li class="rv d3"><span class="n">04</span><h3>Review</h3><p>Assess progress and decide the next step.</p></li></ol>
     <div class="how-foot rv"><a class="btn" href="/our-work">See Our Work <i><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
   </div>

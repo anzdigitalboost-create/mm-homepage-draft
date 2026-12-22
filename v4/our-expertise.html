@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Expertise | MultiMarketing | Cross-Cultural Marketing Agency in Auckland</title>
 <meta name="description" content="Brand strategy, cross-cultural content, outsourced marketing, market entry, industry events and AI solutions for businesses connecting New Zealand and Chinese-speaking markets.">
@@ -457,104 +458,99 @@ body.menu-open header .logo img{filter:invert(1)}
 @media (max-width:760px){.cli-rows{gap:10px}.cli{gap:10px}.cli li{width:118px;border-radius:12px}@keyframes cliMove{to{transform:translateX(calc(-50% - 5px))}}.cn-logos.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cn-list{grid-template-columns:1fr;margin-top:22px}.cn-txt{margin-top:14px}}
 @media (max-width:760px){.sec-top{row-gap:16px}}
 
-/* v4 inner-page hero: page title + sub-heading + Auckland visual */
-.phero{background:linear-gradient(180deg,#f1ecf5 0%,#f8f5f9 70%,#fff 100%);color:var(--ink);padding:clamp(140px,13vw,190px) 0 clamp(56px,6vw,96px);overflow:hidden}
-.phero-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(36px,5vw,90px);align-items:center}
-.phero h1{font-weight:500;font-size:clamp(56px,7.4vw,124px);line-height:.98;letter-spacing:-.035em}
-.phero-sub{margin-top:26px;font-size:clamp(24px,2.5vw,38px);line-height:1.18;letter-spacing:-.02em;font-weight:500;max-width:17ch}
-.phero-txt{margin-top:24px;font-size:18px;color:var(--ink-2);max-width:520px}
-.phero-v{position:relative;margin:0;border-radius:30px;aspect-ratio:5/4;box-shadow:0 30px 60px -30px rgba(49,39,131,.35)}
-.phero-v .im{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:#dcd6e6}
-.phero-v img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.8s var(--ease)}
+/* v4 inner-page hero: big title + sub on white, then one wide, ungraded photo band */
+.phero{background:#fff;color:var(--ink);padding:clamp(140px,12vw,184px) 0 0}
+.phero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(28px,5vw,90px);padding-bottom:clamp(40px,4.4vw,68px)}
+.phero h1{font-weight:500;font-size:clamp(64px,9.4vw,150px);line-height:.9;letter-spacing:-.05em;white-space:nowrap}
+.phero-r{max-width:480px;padding-bottom:.6vw}
+.phero-sub{font-size:clamp(21px,2vw,30px);line-height:1.2;letter-spacing:-.02em;font-weight:500}
+.phero-meta{display:flex;flex-wrap:nowrap;white-space:nowrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.phero-meta span+span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#9a4f9f;vertical-align:middle;margin:0 12px}
+.phero-v{margin:0;height:clamp(300px,46vw,640px);overflow:hidden;background:#e9eef2}
+.phero-v img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 2.6s var(--ease)}
 .phero-v.in img{transform:scale(1)}
-.phero-v::after{content:"";position:absolute;inset:auto -14px -14px auto;width:46%;height:46%;border-radius:30px;background:var(--g-light);z-index:-1;opacity:.85}
-.phero-v .chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:#fff;color:var(--ink);font-size:14px;font-weight:500;box-shadow:0 14px 30px -14px rgba(14,14,16,.35);white-space:nowrap;animation:chipF 6s ease-in-out infinite}
-.phero-v .chip b{font-family:var(--serif);font-weight:500;font-size:20px;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
-.phero-v .chip.dk{background:#141318;color:#fff}
-.phero-v .c1{left:-26px;top:12%}.phero-v .c2{right:-20px;top:46%;animation-delay:-2s}.phero-v .c3{left:12%;bottom:-20px;animation-delay:-4s}
-@keyframes chipF{50%{transform:translateY(-6px)}}
-@media (prefers-reduced-motion:reduce){.phero-v .chip{animation:none}}
-@media (max-width:900px){.phero-g{grid-template-columns:1fr}.phero-v{aspect-ratio:4/3;margin:0 10px}.phero-v .c1{left:-10px}.phero-v .c2{right:-8px}}
-@media (max-width:760px){.phero{padding-top:120px}.phero-v .chip{font-size:12.5px;padding:9px 14px}.phero-v .chip b{font-size:16px}}
+@media (max-width:900px){.phero{padding-top:118px}.phero-top{flex-direction:column;align-items:flex-start;gap:18px}.phero h1{font-size:clamp(54px,15vw,88px)}.phero-v{height:auto;aspect-ratio:4/3}.phero-meta{flex-wrap:wrap;white-space:normal;row-gap:6px;font-size:10.5px;letter-spacing:.05em}.phero-meta span+span::before{margin:0 8px}}
+/* shared section label: number + name, clearly visible */
+.sx-k{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.sx-k .sx-n{background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.04em}
+.sx-k::after{content:"";width:56px;height:1px;background:currentColor;opacity:.35}
+.dark .sx-k{color:#fff}.dark .sx-k .sx-n{background-image:var(--g-dark)}
 
-.belief-g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
-.belief-v{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:end}
-.bp-ph{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:#2a2830}
-.bp-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
-.bp-ph figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:14px;background:rgba(14,14,16,.78);font-size:14px;font-weight:500;line-height:1.3}
-.bp-ph figcaption span{display:block;font-size:11.5px;font-weight:400;color:rgba(255,255,255,.6)}
-.bvals{display:grid;gap:12px}
-.bvals li{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);transition:border-color .4s,background .4s}
-.bvals li:hover{border-color:rgba(238,134,181,.45);background:rgba(255,255,255,.06)}
-.bvals .bi{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--g-dark);color:#fff}
-.bvals .bi svg{width:21px;height:21px}
-.bvals h3{font-size:16px;font-weight:500}
-.bvals p{margin-top:3px;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.62)}
-@media (max-width:1100px){.belief-g{grid-template-columns:1fr}.belief-v{max-width:640px}}
-@media (max-width:560px){.belief-v{grid-template-columns:1fr}.bp-ph{aspect-ratio:4/3}.bp-ph img{object-position:50% 18%}}
+.who2{background:#fff;padding-top:clamp(80px,8vw,130px)}
+.who-lead{margin-top:clamp(28px,3vw,44px);max-width:1080px;font-size:clamp(30px,3.7vw,60px);line-height:1.1;letter-spacing:-.032em;font-weight:500}
+.who-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,72px);margin-top:clamp(44px,5vw,72px);margin-left:auto;max-width:980px;font-size:17.5px;line-height:1.65;color:var(--ink-2)}
+.who-facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:clamp(56px,6vw,96px)}
+.who-facts li{padding-top:22px;border-top:1px solid var(--ink)}
+.who-lead .gt{padding-right:0}
+.who-facts b{display:block;font-size:clamp(34px,3.4vw,52px);line-height:1;letter-spacing:-.035em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.who-facts span{display:block;margin-top:12px;font-size:15px;line-height:1.45;color:var(--muted);max-width:26ch}
+.belief2{position:relative;overflow:hidden;background:#0e0e10;padding:clamp(96px,10vw,160px) 0}
+.belief2::before{content:"";position:absolute;right:-18vw;bottom:-30vw;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(closest-side,rgba(194,106,170,.28),rgba(148,120,220,.12) 55%,transparent);pointer-events:none}
+.belief2 .wrap{position:relative}
+.bl-h{margin-top:clamp(28px,3vw,44px);font-size:clamp(52px,8vw,128px);line-height:.95;letter-spacing:-.045em;font-weight:500}
+.bl-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);margin-top:clamp(56px,6vw,96px);padding-top:clamp(40px,4vw,56px);border-top:1px solid rgba(255,255,255,.14)}
+.bl-q{margin:0}
+.bl-q blockquote{font-size:clamp(24px,2.4vw,36px);line-height:1.28;letter-spacing:-.02em;font-weight:500;color:rgba(255,255,255,.92)}
+.bl-q figcaption{margin-top:26px;font-size:15px;font-weight:500}
+.bl-q figcaption span{display:block;margin-top:3px;font-weight:400;font-size:13.5px;color:rgba(255,255,255,.5)}
+.bl-p{font-size:17.5px;line-height:1.6;color:rgba(255,255,255,.72)}
+.bl-p ol{list-style:none;padding:0;margin:22px 0 24px}
+.bl-p li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:clamp(19px,1.6vw,23px);letter-spacing:-.01em;color:#fff;font-weight:500}
+.bl-p li span{font-size:13px;letter-spacing:.08em;background:var(--g-dark);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bl-end{color:rgba(255,255,255,.72)}
+@media (max-width:900px){.who-cols,.bl-g{grid-template-columns:1fr}.who-facts{grid-template-columns:1fr;gap:0}.who-facts li{padding:18px 0 22px}.who-facts span{margin-top:8px}}
 
-.ex-intro{background:#fff;padding-top:clamp(30px,3vw,50px)}
-.ex-intro .who-txt p:first-child{color:var(--ink)}
-.ex-idx{display:flex;flex-wrap:wrap;gap:10px;margin-top:46px;padding-top:34px;border-top:1px solid var(--line)}
-.ex-idx a{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);font-size:14.5px;font-weight:500;transition:all .35s var(--ease)}
-.ex-idx a span{font-size:12px;color:var(--muted)}
-.ex-idx a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}.ex-idx a:hover span{color:rgba(255,255,255,.6)}
-.xs{scroll-margin-top:90px;background:#fff}
-.xs.alt{background:#f7f4f9}
-.xs-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,5vw,90px);align-items:center}
-.xs.rev .xs-v{order:-1}
-.xs-n{font-size:14px;font-weight:500;letter-spacing:.14em;color:var(--muted)}
-.xs h2{margin-top:16px;font-weight:500;font-size:clamp(32px,3.4vw,54px);line-height:1.06;letter-spacing:-.025em}
-.xs-sub{margin-top:16px;font-size:clamp(19px,1.6vw,23px);line-height:1.35;letter-spacing:-.01em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;max-width:30ch}
-.xs-p{display:grid;gap:16px;margin-top:24px;font-size:17px;line-height:1.6;color:var(--ink-2);max-width:60ch}
-.xs-inc{margin-top:clamp(40px,4vw,60px);padding:clamp(26px,3vw,40px);border-radius:26px;background:#fff;border:1px solid var(--line)}
-.xs.alt .xs-inc{background:#fff}
-.xs-inc h3{font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.xs-inc ul{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 36px}
-.xs-inc li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45}
-.xs-inc li i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--g-light);color:#fff;margin-top:-1px}
-.xs-inc li i svg{width:13px;height:13px}
-.xs-note{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-size:15.5px;color:var(--ink-2);max-width:80ch}
-/* dark AI section */
-.xs.dk{background:#141318;color:#fff}
-.xs.dk .xs-n{color:rgba(255,255,255,.5)}
-.xs.dk .xs-sub{background:var(--g-dark);-webkit-background-clip:text;background-clip:text}
-.xs.dk .xs-p{color:rgba(255,255,255,.72)}
-.xs.dk .xs-inc{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)}
-.xs.dk .xs-inc h3{color:rgba(255,255,255,.5)}
-.xs.dk .xs-inc li i{background:var(--g-dark)}
-.xs.dk .xs-note{border-color:rgba(255,255,255,.12);color:rgba(255,255,255,.7)}
-/* visuals */
-.vb{position:relative;border-radius:28px}
-.vb-photo{aspect-ratio:5/4;box-shadow:0 30px 60px -32px rgba(49,39,131,.4)}
-.vb-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
-.vchip{position:absolute;padding:11px 17px;border-radius:999px;background:#fff;font-size:14px;font-weight:500;box-shadow:0 14px 30px -14px rgba(14,14,16,.35);white-space:nowrap}
-.vchip b{background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
-.vchip.dk{background:#141318;color:#fff}
-.vchip.t1{left:-18px;top:14%}.vchip.t2{right:-16px;bottom:12%}
-.vb-brand,.vb-plan{background:#fff;border:1px solid var(--line);padding:clamp(24px,3vw,38px);box-shadow:0 30px 60px -36px rgba(49,39,131,.35)}
-.bb-top{display:flex;align-items:center;gap:14px}.bb-top b{display:block;font-weight:500}.bb-top small,.bb-type small{display:block;font-size:12.5px;color:var(--muted)}
-.bb-mark{width:46px;height:46px;border-radius:50%;background:#0e0e10;position:relative}.bb-mark::after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--g-dark)}
-.bb-type{display:flex;align-items:center;gap:22px;margin-top:26px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.bb-type .aa{font-size:clamp(64px,7vw,96px);line-height:.9;font-weight:500;letter-spacing:-.04em;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
-.bb-type b{display:block;font-size:20px;font-weight:500;margin:2px 0}
-.bb-sw{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:22px}.bb-sw i{aspect-ratio:1;border-radius:14px;border:1px solid var(--line)}
-.bb-tags{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}.bb-tags span{padding:7px 13px;border-radius:999px;background:#f1ecf5;font-size:13px;font-weight:500}
-.vp-h{display:flex;justify-content:space-between;align-items:center}.vp-h b{font-weight:500;font-size:18px}.vp-h span{padding:5px 12px;border-radius:999px;background:#0e0e10;color:#fff;font-size:12.5px}
-.vb-plan ul{margin-top:20px;display:grid;gap:12px}
-.vb-plan li{display:grid;grid-template-columns:1fr 38%;gap:16px;align-items:center;padding:14px 16px;border-radius:16px;background:#f7f4f9}
-.vb-plan li b{display:block;font-weight:500;font-size:15px}.vb-plan li small{font-size:12.5px;color:var(--muted)}
-.vb-plan .bar{height:6px;border-radius:9px;background:#e7e1ee;overflow:hidden}.vb-plan .bar i{display:block;height:100%;border-radius:inherit;background:var(--g-light)}
-.vp-f{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:13.5px;color:var(--ink-2)}.vp-f .dot{width:9px;height:9px;border-radius:50%;background:#3bb273;box-shadow:0 0 0 4px rgba(59,178,115,.18)}
-.vb-ai{container-type:inline-size;aspect-ratio:1;max-width:520px;margin-inline:auto;width:100%}
+.ex2{background:#fff;padding-top:clamp(80px,8vw,130px)}
+.ex2 .who-lead{max-width:1040px}
+.ex-tag{margin-top:22px;font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.svc-cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(56px,6vw,90px)}
+.svc-cards a{position:relative;display:flex;flex-direction:column;min-height:230px;padding:26px 26px 28px;border-radius:22px;background:#f5f2f8;overflow:hidden;transition:background .45s var(--ease),color .45s var(--ease),transform .5s var(--ease)}
+.svc-cards a::after{content:"";position:absolute;inset:0;background:var(--g-light);opacity:0;transition:opacity .45s var(--ease)}
+.svc-cards a>*{position:relative;z-index:1}
+.svc-cards .n{font-size:13px;font-weight:500;letter-spacing:.1em;color:var(--muted);transition:color .45s}
+.svc-cards h3{margin-top:auto;font-size:clamp(21px,1.75vw,26px);line-height:1.15;letter-spacing:-.02em;font-weight:500;max-width:15ch}
+.svc-cards p{margin-top:10px;font-size:15px;line-height:1.45;color:var(--ink-2);max-width:32ch;transition:color .45s}
+.svc-cards .ar{position:absolute;top:22px;right:22px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:all .45s var(--ease)}
+.svc-cards .ar svg{width:15px;height:15px}
+.svc-cards a:hover{color:#fff;transform:translateY(-4px)}
+.svc-cards a:hover::after{opacity:1}
+.svc-cards a:hover .n,.svc-cards a:hover p{color:rgba(255,255,255,.8)}
+.svc-cards a:hover .ar{border-color:rgba(255,255,255,.5);transform:rotate(45deg)}
+.xs2{scroll-margin-top:80px;background:#fff;padding:clamp(88px,9vw,140px) 0}
+.xs2.alt{background:#f7f4f9}
+.xs2-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,110px);align-items:start}
+.xs2-h{position:sticky;top:110px}
+.xs2-n{display:block;font-size:clamp(76px,8.4vw,136px);line-height:.82;letter-spacing:-.05em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.xs2 h2{margin-top:clamp(22px,2.4vw,34px);font-size:clamp(32px,3.2vw,50px);line-height:1.05;letter-spacing:-.03em;font-weight:500}
+.xs2-sub{margin-top:16px;font-size:clamp(18px,1.5vw,22px);line-height:1.35;letter-spacing:-.01em;font-weight:500;color:var(--ink-2);max-width:30ch}
+.xs2-ph{margin:clamp(30px,3vw,44px) 0 0;border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.xs2-ph img{width:100%;height:100%;object-fit:cover}
+.xs2-p{display:grid;gap:18px;font-size:18px;line-height:1.65;color:var(--ink-2)}
+.xs2-p p:first-child{font-size:clamp(21px,1.7vw,25px);line-height:1.4;letter-spacing:-.015em;color:var(--ink);font-weight:500}
+.xs2-inc{margin-top:clamp(40px,4vw,56px)}
+.xs2-inc h3{font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-bottom:14px}
+.xs2-inc ol{list-style:none;padding:0}
+.xs2-inc li{display:grid;grid-template-columns:44px 1fr;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.xs2-inc li:last-child{border-bottom:1px solid var(--line)}
+.xs2-inc .xs2-tags li,.xs2-inc .xs2-tags li:last-child{border:1px solid var(--line)}
+.xs2-inc li span{font-size:12.5px;letter-spacing:.06em;color:var(--muted)}
+.xs2-note{margin-top:26px;padding:20px 22px;border-radius:16px;background:rgba(154,79,159,.07);font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+.xs2.dk{background:#0e0e10;color:#fff}
+.xs2.dk .xs2-n{background-image:var(--g-dark)}
+.xs2.dk .xs2-sub,.xs2.dk .xs2-p{color:rgba(255,255,255,.7)}
+.xs2.dk .xs2-p p:first-child{color:#fff}
+.xs2.dk .xs2-inc ol{list-style:none;padding:0}
+.xs2-inc li{border-color:rgba(255,255,255,.12)}
+.xs2.dk .xs2-inc h3,.xs2.dk .xs2-inc li span{color:rgba(255,255,255,.45)}
+.xs2.dk .xs2-note{background:rgba(255,255,255,.06);color:rgba(255,255,255,.75)}
+.vb-ai{position:relative;container-type:inline-size;aspect-ratio:1;max-width:400px;margin-top:clamp(30px,3vw,44px);width:100%}
 .orb{position:absolute;inset:0;--r:40cqw}
 .orb .ring{position:absolute;inset:10%;border-radius:50%;border:1px dashed rgba(255,255,255,.22)}
 .orb .ring.r2{inset:30%;border-style:solid;border-color:rgba(255,255,255,.08)}
-.orb .core{position:absolute;left:50%;top:50%;width:38%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 30% 30%,#9478dc,#312783 70%);font-size:clamp(16px,4.4cqw,22px);font-weight:500;box-shadow:0 0 0 10px rgba(148,120,220,.12),0 0 60px rgba(148,120,220,.45)}
-.orb .core small{display:block;font-size:clamp(10px,2.4cqw,12px);font-weight:400;color:rgba(255,255,255,.7);margin-top:4px}
-.orb .on{position:absolute;left:50%;top:50%;padding:9px 15px;border-radius:999px;background:#fff;color:var(--ink);font-size:clamp(12px,3cqw,14px);font-weight:500;white-space:nowrap;transform:translate(-50%,-50%) rotate(calc(var(--a) - 90deg)) translateX(var(--r)) rotate(calc(90deg - var(--a)))}
+.orb .core{position:absolute;left:50%;top:50%;width:38%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 30% 30%,#9478dc,#312783 70%);font-size:clamp(14px,4.4cqw,20px);font-weight:500;box-shadow:0 0 0 10px rgba(148,120,220,.12),0 0 60px rgba(148,120,220,.45)}
+.orb .core small{display:block;font-size:clamp(10px,2.6cqw,12px);font-weight:400;color:rgba(255,255,255,.7);margin-top:4px}
+.orb .on{position:absolute;left:50%;top:50%;padding:8px 13px;border-radius:999px;background:#fff;color:var(--ink);font-size:clamp(11px,3cqw,13px);font-weight:500;white-space:nowrap;transform:translate(-50%,-50%) rotate(calc(var(--a) - 90deg)) translateX(var(--r)) rotate(calc(90deg - var(--a)))}
 .orb .n0{--a:0deg}.orb .n1{--a:60deg}.orb .n2{--a:120deg}.orb .n3{--a:180deg}.orb .n4{--a:240deg}.orb .n5{--a:300deg}
-/* ways to work together */
 .ways{background:#fff}
 .ways-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(36px,4vw,56px)}
 .ways-g li{display:flex;flex-direction:column;gap:14px;padding:28px 24px 30px;border-radius:24px;background:#f7f4f9;border:1px solid transparent;transition:border-color .4s,transform .5s var(--ease),background .4s}
@@ -562,9 +558,29 @@ body.menu-open header .logo img{filter:invert(1)}
 .ways-g .wi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#0e0e10;color:#fff}.ways-g .wi svg{width:22px;height:22px}
 .ways-g h3{font-size:20px;font-weight:500;line-height:1.2;letter-spacing:-.01em}
 .ways-g p{font-size:15px;line-height:1.55;color:var(--ink-2)}
-@media (max-width:1100px){.ways-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:900px){.xs-g{grid-template-columns:1fr}.xs.rev .xs-v{order:0}.xs-inc ul{grid-template-columns:1fr}.vb-photo,.vb-brand,.vb-plan{margin:0 10px}}
-@media (max-width:760px){.ways-g{grid-template-columns:1fr}.vchip{font-size:12.5px;padding:9px 13px}.vchip.t1{left:-8px}.vchip.t2{right:-8px}}
+.xs2{padding:clamp(72px,7vw,110px) 0}
+.xs2-lead{font-size:clamp(21px,1.75vw,26px);line-height:1.4;letter-spacing:-.015em;font-weight:500;color:var(--ink)}
+.xs2.dk .xs2-lead{color:#fff}
+.xs2-more{margin-top:18px}
+.xs2-more summary{list-style:none;display:inline-flex;align-items:center;gap:10px;cursor:pointer;font-size:14.5px;font-weight:500;padding:9px 16px;border-radius:999px;border:1px solid var(--line);transition:background .3s,color .3s}
+.xs2-more summary::-webkit-details-marker{display:none}
+.xs2-more summary:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.xs2-more summary i{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .3s}
+.xs2-more[open] summary i{transform:rotate(225deg) translateY(-2px)}
+.xs2-more .c,.xs2-more[open] .o{display:none}.xs2-more[open] .c{display:inline}
+.xs2-more .xs2-p{margin-top:22px;font-size:17px}
+.xs2.dk .xs2-more summary{border-color:rgba(255,255,255,.2)}
+.xs2.dk .xs2-more summary:hover{background:#fff;color:var(--ink)}
+.xs2-inc{margin-top:clamp(34px,3.4vw,48px)}
+.xs2-tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.xs2-tags li{display:block;grid-template-columns:none;padding:9px 15px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14.5px;line-height:1.3;color:var(--ink-2)}
+.xs2.alt .xs2-tags li{background:#fff}
+.xs2:not(.alt):not(.dk) .xs2-tags li{background:#f5f2f8;border-color:transparent}
+.xs2.dk .xs2-tags li{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:rgba(255,255,255,.82)}
+.xs2-b .xs2-p p:first-child{font-size:inherit;font-weight:400;color:inherit;letter-spacing:0;line-height:1.65}
+@media (max-width:1100px){.ways-g{grid-template-columns:repeat(2,minmax(0,1fr))}.svc-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.xs2-g{grid-template-columns:1fr}.xs2-h{position:static}}
+@media (max-width:760px){.ways-g,.svc-cards{grid-template-columns:1fr}.svc-cards a{min-height:0}.svc-cards h3{margin-top:28px}}
 </style>
 </head>
 <body>
@@ -584,81 +600,69 @@ body.menu-open header .logo img{filter:invert(1)}
 
 <main>
 <section class="phero">
-  <div class="wrap phero-g">
-    <div>
-      <h1 class="rise">Our Expertise</h1>
-      <p class="phero-sub rise">From Strategy to Lasting <span class="it gt">Influence.</span></p><p class="phero-txt rv d2">Brand Strategy · Content Marketing · Market Activation</p>
-    </div>
-    <figure class="phero-v rv d1"><div class="im"><img src="../assets/v4/harbour-b.jpg" alt="Aerial view of yachts moored in an Auckland harbour"></div><span class="chip c1"><b>6</b> Specialist services</span><span class="chip c2 dk">Brand · Content · Activation</span><span class="chip c3"><b>EN</b> · 中文 Delivery</span></figure>
+  <div class="wrap phero-top">
+    <h1 class="rise">Our Expertise</h1>
+    <div class="phero-r"><p class="phero-sub rise">From Strategy to Lasting <span class="gt">Influence.</span></p><div class="phero-meta rv d2"><span>Brand Strategy</span><span>Content Marketing</span><span>Market Activation</span></div></div>
   </div>
+  <figure class="phero-v rv"><img src="../assets/v4/build-gable.jpg" alt="Gable of a new home with dark weatherboard cladding against a clear blue sky"></figure>
 </section>
 
-<section class="sec ex-intro">
+<section class="sec ex2">
   <div class="wrap">
-    <div class="who-grid">
-      <div class="kicker rv">What We Do</div>
-      <div class="who-txt"><p class="rv">We help businesses build trusted brands, connect across cultures and turn marketing plans into action.</p><p class="rv d1">From engaging New Zealand’s Chinese-speaking communities to helping overseas brands establish a local presence, we combine cultural insight with brand strategy, creative production and practical delivery.</p><p class="rv d2">Our experience spans property, construction, financial and professional services. Whether you need a new brand direction, an ongoing marketing team, a market launch or an AI solution, we bring the right expertise together around your goals.</p></div>
+    <div class="sx-k rv">What We Do</div>
+    <p class="who-lead rise">We help businesses build <span class="gt">trusted brands</span>, connect across cultures and turn marketing plans into action.</p>
+    <div class="who-cols">
+      <p class="rv">From engaging New Zealand’s Chinese-speaking communities to helping overseas brands establish a local presence, we combine cultural insight with brand strategy, creative production and practical delivery.</p>
+      <p class="rv d1">Our experience spans property, construction, financial and professional services. Whether you need a new brand direction, an ongoing marketing team, a market launch or an AI solution, we bring the right expertise together around your goals.</p>
     </div>
-    <nav class="ex-idx rv" aria-label="Services on this page"><a href="#brand-strategy"><span>01</span>Brand Strategy &amp; Management</a><a href="#content-communications"><span>02</span>Cross-Cultural Content &amp; Communications</a><a href="#outsourced-marketing"><span>03</span>Outsourced Marketing</a><a href="#market-entry"><span>04</span>Market Entry &amp; Activation</a><a href="#industry-events"><span>05</span>Industry Engagement &amp; Events</a><a href="#ai-solutions"><span>06</span>AI Solutions &amp; Automation</a></nav>
+    <ul class="svc-cards" aria-label="Services on this page"><li class="rv"><a href="#brand-strategy"><span class="n">01</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><h3>Brand Strategy &amp; Management</h3><p>Clear positioning, distinctive identity and consistent brand expression.</p></a></li><li class="rv d1"><a href="#content-communications"><span class="n">02</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><h3>Cross-Cultural Content &amp; Communications</h3><p>Relevant stories and campaigns that connect across cultures.</p></a></li><li class="rv d2"><a href="#outsourced-marketing"><span class="n">03</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><h3>Outsourced Marketing</h3><p>Your marketing team, from planning to delivery.</p></a></li><li class="rv"><a href="#market-entry"><span class="n">04</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><h3>Market Entry &amp; Activation</h3><p>Local insight and marketing support for your New Zealand presence.</p></a></li><li class="rv d1"><a href="#industry-events"><span class="n">05</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><h3>Industry Engagement &amp; Events</h3><p>Industry partnerships and events that bring people together.</p></a></li><li class="rv d2"><a href="#ai-solutions"><span class="n">06</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><h3>AI Solutions &amp; Automation</h3><p>Practical AI and automation for everyday business needs.</p></a></li></ul>
   </div>
 </section>
-<section class="xs sec" id="brand-strategy">
-  <div class="wrap">
-    <div class="xs-g">
-      <div class="xs-t"><div class="xs-n rv">01 / 06</div><h2 class="rise">Brand Strategy &amp; Management</h2><p class="xs-sub rv d1">Define your brand. Make it recognisable. Keep it consistent.</p><div class="xs-p rv d1"><p>We help businesses build, refresh and manage their brands, from positioning and messaging to visual identity and everyday marketing materials.</p><p>For brands communicating across cultures, we consider how different audiences understand your business and what matters to them. The result is a clear brand direction that stays consistent while allowing its expression to adapt to each audience.</p></div></div>
-      <div class="xs-v rv d1"><div class="vb vb-brand"><div class="bb-top"><span class="bb-mark"></span><div><b>Brand guidelines</b><small>v2.0 · EN / 中文</small></div></div><div class="bb-type"><span class="aa">Aa</span><div><small>Headings</small><b>General Sans</b><small>Body · Noto Sans SC</small></div></div><div class="bb-sw"><i style="background:#0e0e10"></i><i style="background:#312783"></i><i style="background:#9a4f9f"></i><i style="background:#e2739f"></i><i style="background:#f1ecf5"></i></div><div class="bb-tags"><span>Clear</span><span>Distinctive</span><span>Consistent</span></div></div></div>
-    </div>
-    <div class="xs-inc rv"><h3>Our services include</h3><ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Brand reviews, audience insight and market positioning</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Brand strategy, value propositions and messaging</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Brand storytelling and tone of voice</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Brand refresh, rebranding and visual identity</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Brand guidelines, rollout and ongoing consistency management</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Company profiles, credentials presentations, brochures and marketing templates</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Website strategy, content and design, with development coordinated through specialist partners</li></ul></div>
+<section class="xs2" id="brand-strategy">
+  <div class="wrap xs2-g">
+    <div class="xs2-h"><span class="xs2-n rv">01</span><h2 class="rise">Brand Strategy &amp; Management</h2><p class="xs2-sub rv d1">Define your brand. Make it recognisable. Keep it consistent.</p></div>
+    <div class="xs2-b rv"><p class="xs2-lead">We help businesses build, refresh and manage their brands, from positioning and messaging to visual identity and everyday marketing materials.</p><details class="xs2-more"><summary><span class="o">Read more</span><span class="c">Show less</span><i aria-hidden="true"></i></summary><div class="xs2-p"><p>For brands communicating across cultures, we consider how different audiences understand your business and what matters to them. The result is a clear brand direction that stays consistent while allowing its expression to adapt to each audience.</p></div></details>
+      <div class="xs2-inc"><h3>Our services include</h3><ul class="xs2-tags"><li>Brand reviews, audience insight and market positioning</li><li>Brand strategy, value propositions and messaging</li><li>Brand storytelling and tone of voice</li><li>Brand refresh, rebranding and visual identity</li><li>Brand guidelines, rollout and ongoing consistency management</li><li>Company profiles, credentials presentations, brochures and marketing templates</li><li>Website strategy, content and design, with development coordinated through specialist partners</li></ul></div></div>
   </div>
 </section>
-<section class="xs sec alt rev" id="content-communications">
-  <div class="wrap">
-    <div class="xs-g">
-      <div class="xs-t"><div class="xs-n rv">02 / 06</div><h2 class="rise">Cross-Cultural Content &amp; Communications</h2><p class="xs-sub rv d1">Make your message relevant to the people you want to reach.</p><div class="xs-p rv d1"><p>Effective cross-cultural communication starts with understanding how people think, what they value and where they look for information.</p><p>Working in English and Chinese, we turn your expertise, people and projects into stories and campaigns shaped for their audience. Our understanding of both New Zealand and China, supported by relationships and resources in both markets, informs the language, creative approach and channels we recommend.</p><p>We connect planning, production and distribution so your communications work together across social media, publications, video, email and media coverage.</p></div></div>
-      <div class="xs-v rv d1"><div class="vb vb-photo"><img src="../assets/v3/cases/case2.jpg" alt="PlaceMakers x GIB bilingual video content" loading="lazy"><span class="vchip t1"><b>EN</b> · 中文</span><span class="vchip t2 dk">WeChat · Rednote · LinkedIn</span></div></div>
-    </div>
-    <div class="xs-inc rv"><h3>Our services include</h3><ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Content strategy, thought leadership and campaign planning</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>English and Chinese copywriting, translation and localisation</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Articles, interviews, project stories and commemorative publications</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Video production, photography and content design</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>WeChat Official Account, Rednote and LinkedIn content and account management</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Website content, newsletters and email communications</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Media planning, buying, PR and campaign distribution</li></ul><p class="xs-note">Where relevant, we incorporate YIJU’s industry platforms and other Chinese- and English-language media, with placements agreed as part of the programme.</p></div>
+<section class="xs2 alt" id="content-communications">
+  <div class="wrap xs2-g">
+    <div class="xs2-h"><span class="xs2-n rv">02</span><h2 class="rise">Cross-Cultural Content &amp; Communications</h2><p class="xs2-sub rv d1">Make your message relevant to the people you want to reach.</p><figure class="xs2-ph rv d1"><img src="../assets/v3/cases/case2.jpg" alt="PlaceMakers x GIB bilingual video content" loading="lazy"></figure></div>
+    <div class="xs2-b rv"><p class="xs2-lead">Effective cross-cultural communication starts with understanding how people think, what they value and where they look for information.</p><details class="xs2-more"><summary><span class="o">Read more</span><span class="c">Show less</span><i aria-hidden="true"></i></summary><div class="xs2-p"><p>Working in English and Chinese, we turn your expertise, people and projects into stories and campaigns shaped for their audience. Our understanding of both New Zealand and China, supported by relationships and resources in both markets, informs the language, creative approach and channels we recommend.</p><p>We connect planning, production and distribution so your communications work together across social media, publications, video, email and media coverage.</p><p class="xs2-note">Where relevant, we incorporate YIJU’s industry platforms and other Chinese- and English-language media, with placements agreed as part of the programme.</p></div></details>
+      <div class="xs2-inc"><h3>Our services include</h3><ul class="xs2-tags"><li>Content strategy, thought leadership and campaign planning</li><li>English and Chinese copywriting, translation and localisation</li><li>Articles, interviews, project stories and commemorative publications</li><li>Video production, photography and content design</li><li>WeChat Official Account, Rednote and LinkedIn content and account management</li><li>Website content, newsletters and email communications</li><li>Media planning, buying, PR and campaign distribution</li></ul></div></div>
   </div>
 </section>
-<section class="xs sec" id="outsourced-marketing">
-  <div class="wrap">
-    <div class="xs-g">
-      <div class="xs-t"><div class="xs-n rv">03 / 06</div><h2 class="rise">Outsourced Marketing</h2><p class="xs-sub rv d1">An extension of your team, with responsibility for getting the work done.</p><div class="xs-p rv d1"><p>We act as your outsourced marketing department or provide additional capability to your existing team.</p><p>Working with your leadership, we agree priorities and manage an ongoing programme of activity. We coordinate planning, content, channels, campaigns and specialist suppliers, giving you a clear point of contact and a consistent delivery process.</p><p>For business and industry associations, this can also include communications supporting membership, sponsorship and major industry initiatives.</p></div></div>
-      <div class="xs-v rv d1"><div class="vb vb-plan"><div class="vp-h"><b>Marketing programme</b><span>Q1</span></div><ul><li><div><b>Quarterly plan</b><small>Agreed</small></div><span class="bar"><i style="width:100%"></i></span></li><li><div><b>Content calendar</b><small>In production</small></div><span class="bar"><i style="width:72%"></i></span></li><li><div><b>Industry campaign</b><small>Scheduled</small></div><span class="bar"><i style="width:45%"></i></span></li><li><div><b>Monthly report</b><small>Due Fri</small></div><span class="bar"><i style="width:20%"></i></span></li></ul><div class="vp-f"><span class="dot"></span>One point of contact · weekly check-in</div></div></div>
-    </div>
-    <div class="xs-inc rv"><h3>Our services include</h3><ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Marketing strategy, annual and quarterly planning</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Day-to-day management, budget tracking and supplier coordination</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Content planning, production workflows and approvals</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Social media management, newsletters and website content</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Campaign planning and execution</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Membership, sponsorship and industry programme marketing</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Performance reporting, strategic reviews and ongoing improvement</li></ul><p class="xs-note">Engage us to manage an agreed marketing function or support the areas where your team needs extra capacity.</p></div>
+<section class="xs2" id="outsourced-marketing">
+  <div class="wrap xs2-g">
+    <div class="xs2-h"><span class="xs2-n rv">03</span><h2 class="rise">Outsourced Marketing</h2><p class="xs2-sub rv d1">An extension of your team, with responsibility for getting the work done.</p></div>
+    <div class="xs2-b rv"><p class="xs2-lead">We act as your outsourced marketing department or provide additional capability to your existing team.</p><details class="xs2-more"><summary><span class="o">Read more</span><span class="c">Show less</span><i aria-hidden="true"></i></summary><div class="xs2-p"><p>Working with your leadership, we agree priorities and manage an ongoing programme of activity. We coordinate planning, content, channels, campaigns and specialist suppliers, giving you a clear point of contact and a consistent delivery process.</p><p>For business and industry associations, this can also include communications supporting membership, sponsorship and major industry initiatives.</p><p class="xs2-note">Engage us to manage an agreed marketing function or support the areas where your team needs extra capacity.</p></div></details>
+      <div class="xs2-inc"><h3>Our services include</h3><ul class="xs2-tags"><li>Marketing strategy, annual and quarterly planning</li><li>Day-to-day management, budget tracking and supplier coordination</li><li>Content planning, production workflows and approvals</li><li>Social media management, newsletters and website content</li><li>Campaign planning and execution</li><li>Membership, sponsorship and industry programme marketing</li><li>Performance reporting, strategic reviews and ongoing improvement</li></ul></div></div>
   </div>
 </section>
-<section class="xs sec alt rev" id="market-entry">
-  <div class="wrap">
-    <div class="xs-g">
-      <div class="xs-t"><div class="xs-n rv">04 / 06</div><h2 class="rise">Market Entry &amp; Activation</h2><p class="xs-sub rv d1">Build your presence in New Zealand with a local team.</p><div class="xs-p rv d1"><p>We help Chinese and international businesses prepare for the New Zealand market and put their marketing into practice.</p><p>Our role covers brand, marketing and communications: understanding local audiences, adapting your proposition, preparing materials and coordinating launch activity. We work directly with incoming businesses and institutions, or alongside associations, agencies and advisers supporting their clients’ or members’ expansion.</p><p>For Chinese-owned businesses already established here, we also develop communications that reach wider English-speaking audiences.</p></div></div>
-      <div class="xs-v rv d1"><div class="vb vb-photo"><img src="../assets/v4/cbd-c.jpg" alt="Auckland waterfront and city skyline" loading="lazy"><span class="vchip t1">Local insight</span><span class="vchip t2 dk">Launch · Activate · Review</span></div></div>
-    </div>
-    <div class="xs-inc rv"><h3>Our services include</h3><ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Local audience, industry and channel insight</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Market positioning, messaging and brand localisation</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Market-entry marketing and communications planning</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Launch campaigns, media activity and local activation</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Industry introductions, delegation visits and partner engagement</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Local marketing delivery for overseas agencies and advisers</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Pilot campaigns, performance reviews and next-stage planning</li></ul></div>
+<section class="xs2 alt" id="market-entry">
+  <div class="wrap xs2-g">
+    <div class="xs2-h"><span class="xs2-n rv">04</span><h2 class="rise">Market Entry &amp; Activation</h2><p class="xs2-sub rv d1">Build your presence in New Zealand with a local team.</p></div>
+    <div class="xs2-b rv"><p class="xs2-lead">We help Chinese and international businesses prepare for the New Zealand market and put their marketing into practice.</p><details class="xs2-more"><summary><span class="o">Read more</span><span class="c">Show less</span><i aria-hidden="true"></i></summary><div class="xs2-p"><p>Our role covers brand, marketing and communications: understanding local audiences, adapting your proposition, preparing materials and coordinating launch activity. We work directly with incoming businesses and institutions, or alongside associations, agencies and advisers supporting their clients’ or members’ expansion.</p><p>For Chinese-owned businesses already established here, we also develop communications that reach wider English-speaking audiences.</p></div></details>
+      <div class="xs2-inc"><h3>Our services include</h3><ul class="xs2-tags"><li>Local audience, industry and channel insight</li><li>Market positioning, messaging and brand localisation</li><li>Market-entry marketing and communications planning</li><li>Launch campaigns, media activity and local activation</li><li>Industry introductions, delegation visits and partner engagement</li><li>Local marketing delivery for overseas agencies and advisers</li><li>Pilot campaigns, performance reviews and next-stage planning</li></ul></div></div>
   </div>
 </section>
-<section class="xs sec" id="industry-events">
-  <div class="wrap">
-    <div class="xs-g">
-      <div class="xs-t"><div class="xs-n rv">05 / 06</div><h2 class="rise">Industry Engagement &amp; Events</h2><p class="xs-sub rv d1">Bring the right people together—and keep the conversation going.</p><div class="xs-p rv d1"><p>We help businesses engage industry communities through partnerships, events and ongoing programmes.</p><p>From recruiting sponsors and exhibitors to attracting audiences and coordinating delivery, we connect communications with the practical work behind each initiative. Our involvement in New Zealand’s property and construction sector brings an understanding of the relationships involved and the importance of follow-through before, during and after an event.</p></div></div>
-      <div class="xs-v rv d1"><div class="vb vb-photo"><img src="../assets/v3/cases/case1.jpg" alt="Exhibition floor at the New Zealand International Building Expo &amp; Summit" loading="lazy"><span class="vchip t1">Sponsors &amp; exhibitors</span><span class="vchip t2 dk">Before · During · After</span></div></div>
-    </div>
-    <div class="xs-inc rv"><h3>Our services include</h3><ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Industry engagement and partnership planning</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Sponsor and exhibitor recruitment, management and coordination</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Visitor marketing, awards promotion and entrant administration</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Industry report and publication coordination</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Brand launches, anniversaries and appreciation campaigns</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Event planning, supplier coordination and on-site delivery</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Branded merchandise sourcing and production coordination</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Event photography, video and follow-up communications</li></ul></div>
+<section class="xs2" id="industry-events">
+  <div class="wrap xs2-g">
+    <div class="xs2-h"><span class="xs2-n rv">05</span><h2 class="rise">Industry Engagement &amp; Events</h2><p class="xs2-sub rv d1">Bring the right people together—and keep the conversation going.</p><figure class="xs2-ph rv d1"><img src="../assets/v3/cases/case1.jpg" alt="Exhibition floor at the New Zealand International Building Expo &amp; Summit" loading="lazy"></figure></div>
+    <div class="xs2-b rv"><p class="xs2-lead">We help businesses engage industry communities through partnerships, events and ongoing programmes.</p><details class="xs2-more"><summary><span class="o">Read more</span><span class="c">Show less</span><i aria-hidden="true"></i></summary><div class="xs2-p"><p>From recruiting sponsors and exhibitors to attracting audiences and coordinating delivery, we connect communications with the practical work behind each initiative. Our involvement in New Zealand’s property and construction sector brings an understanding of the relationships involved and the importance of follow-through before, during and after an event.</p></div></details>
+      <div class="xs2-inc"><h3>Our services include</h3><ul class="xs2-tags"><li>Industry engagement and partnership planning</li><li>Sponsor and exhibitor recruitment, management and coordination</li><li>Visitor marketing, awards promotion and entrant administration</li><li>Industry report and publication coordination</li><li>Brand launches, anniversaries and appreciation campaigns</li><li>Event planning, supplier coordination and on-site delivery</li><li>Branded merchandise sourcing and production coordination</li><li>Event photography, video and follow-up communications</li></ul></div></div>
   </div>
 </section>
-<section class="xs sec dk dark rev" id="ai-solutions">
-  <div class="wrap">
-    <div class="xs-g">
-      <div class="xs-t"><div class="xs-n rv">06 / 06</div><h2 class="rise">AI Solutions &amp; Automation</h2><p class="xs-sub rv d1">One connected system. Your data, your rules.</p><div class="xs-p rv d1"><p>We design and build AI-powered software around the way your business works, connecting websites, customer management, orders, inventory and after-sales support.</p><p>Start with one process or bring several functions together. We build around your workflows and business rules, connecting existing tools or replacing disconnected systems where needed. Your data stays in a database you own, while AI helps handle routine tasks, from answering product enquiries to preparing orders and scheduling follow-ups.</p></div></div>
-      <div class="xs-v rv d1"><div class="vb vb-ai" aria-hidden="true"><div class="orb"><span class="ring r1"></span><span class="ring r2"></span><span class="core">Your data<small>One connected system</small></span><span class="on n0">Website</span><span class="on n1">CRM</span><span class="on n2">ERP</span><span class="on n3">Inventory</span><span class="on n4">Delivery</span><span class="on n5">After-sales</span></div></div></div>
-    </div>
-    <div class="xs-inc rv"><h3>Our services include</h3><ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Bilingual websites connected to enquiries, bookings and orders</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Customer management, sales tracking and quotation systems</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Order processing, inventory and delivery coordination</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>AI customer service using your product and business information</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Industry-specific software and workflow automation</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Data migration, system integration and reporting</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></i>Team training, ongoing support and system improvements</li></ul><p class="xs-note">We start with a practical business need, then build and connect in stages. Role-based access, activity logs and human approvals help your team stay in control.</p></div>
+<section class="xs2 dk dark" id="ai-solutions">
+  <div class="wrap xs2-g">
+    <div class="xs2-h"><span class="xs2-n rv">06</span><h2 class="rise">AI Solutions &amp; Automation</h2><p class="xs2-sub rv d1">One connected system. Your data, your rules.</p><div class="vb-ai rv d1" aria-hidden="true"><div class="orb"><span class="ring r1"></span><span class="ring r2"></span><span class="core">Your data<small>One connected system</small></span><span class="on n0">Website</span><span class="on n1">CRM</span><span class="on n2">ERP</span><span class="on n3">Inventory</span><span class="on n4">Delivery</span><span class="on n5">After-sales</span></div></div></div>
+    <div class="xs2-b rv"><p class="xs2-lead">We design and build AI-powered software around the way your business works, connecting websites, customer management, orders, inventory and after-sales support.</p><details class="xs2-more"><summary><span class="o">Read more</span><span class="c">Show less</span><i aria-hidden="true"></i></summary><div class="xs2-p"><p>Start with one process or bring several functions together. We build around your workflows and business rules, connecting existing tools or replacing disconnected systems where needed. Your data stays in a database you own, while AI helps handle routine tasks, from answering product enquiries to preparing orders and scheduling follow-ups.</p><p class="xs2-note">We start with a practical business need, then build and connect in stages. Role-based access, activity logs and human approvals help your team stay in control.</p></div></details>
+      <div class="xs2-inc"><h3>Our services include</h3><ul class="xs2-tags"><li>Bilingual websites connected to enquiries, bookings and orders</li><li>Customer management, sales tracking and quotation systems</li><li>Order processing, inventory and delivery coordination</li><li>AI customer service using your product and business information</li><li>Industry-specific software and workflow automation</li><li>Data migration, system integration and reporting</li><li>Team training, ongoing support and system improvements</li></ul></div></div>
   </div>
 </section>
 <section class="sec ways" id="work-together">
   <div class="wrap">
-    <div class="sec-top"><div><div class="kicker rv">How We Engage</div><h2 class="h2 rise" style="margin-top:18px">Ways to Work <span class="it gt">Together</span></h2></div></div>
+    <div class="sec-top"><div><div class="sx-k rv">How We Engage</div><h2 class="h2 rise" style="margin-top:18px">Ways to Work <span class="it gt">Together</span></h2></div></div>
     <ul class="ways-g"><li class="rv"><span class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M18 3v3.6h-3.6M6 21v-3.6h3.6"/></svg></span><h3>Ongoing Partnership</h3><p>An extension of your team, with an agreed programme of brand, communications, marketing or AI support. We set priorities together, manage delivery and review progress regularly.</p></li><li class="rv d1"><span class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h5M8 17h3"/></svg></span><h3>Defined Project or Campaign</h3><p>A focused brief with clear deliverables, responsibilities, timing and budget. Work with us on a brand refresh, website, campaign, industry event or AI solution, from planning through to implementation.</p></li><li class="rv d2"><span class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span><h3>Market-Entry &amp; Local Delivery Partnership</h3><p>Local brand, marketing and activation support for businesses entering New Zealand. We work directly with incoming businesses or alongside associations, agencies and advisers supporting their expansion.</p></li><li class="rv d3"><span class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><h3>Specialist Collaboration</h3><p>Bring us into your client project or combine your expertise with ours. We work with creative, digital and technology partners to agree responsibilities and deliver a coordinated solution.</p></li></ul>
   </div>
 </section>
