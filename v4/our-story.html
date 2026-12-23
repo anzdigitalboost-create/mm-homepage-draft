@@ -526,9 +526,10 @@ main .btn:hover{background:#000}
 .pp{background:none;border:0;padding:0 0 20px}
 .pp:hover{transform:none;box-shadow:none;background:none}
 .pp .ph{background:#f4ecf4}
+main .pp .ph{border-radius:18px!important;overflow:hidden}
 .pp .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--g-light);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease);z-index:2}
 .pp:hover .ph::after,.pp.open .ph::after{transform:scaleX(1)}
-.pp h3{margin:18px 0 0;font-size:20px;letter-spacing:-.015em}
+.pp h3{margin:18px 0 0;padding:0;font-size:20px;letter-spacing:-.015em}
 .pp .role,.pp:hover .role{display:block;margin:6px 0 0;padding:0;border:0;font-size:12px;letter-spacing:.12em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
 .pp .em{margin-left:0;margin-right:0}
 .pp .bio{margin-left:0;margin-right:0}
