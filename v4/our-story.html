@@ -501,79 +501,74 @@ body.menu-open header .logo img{filter:invert(1)}
 @media (max-width:900px){.who-cols,.bl-g{grid-template-columns:1fr}.who-facts{grid-template-columns:1fr;gap:0}.who-facts li{padding:18px 0 22px}.who-facts span{margin-top:8px}}
 </style>
 <style id="sharp">
-:root{--paper:#f4f3ef;--accent:#312783}
-body.inner *,body.inner *::before,body.inner *::after{border-radius:0!important}
-body.inner{background:#fff}
-/* gradient text -> solid */
-body.inner .gt,body.inner .sx-k .sx-n,body.inner .who-facts b,body.inner .how .n,body.inner .pp .ini,body.inner .bl-p li span,body.inner .xs2-n{background:none!important;-webkit-text-fill-color:currentColor;color:var(--accent)}
-body.inner .who-facts b{color:var(--ink)}
-body.inner .how .n{font-family:inherit;font-size:14px;letter-spacing:.14em;font-weight:500}
-/* buttons: flat rectangles, no gradient discs */
-body.inner .btn{height:48px;padding:0 22px;gap:12px}
-body.inner .btn i{width:auto;height:auto;background:none}
-body.inner .btn i svg{stroke:currentColor}
-body.inner .btn:hover{background:var(--accent);color:#fff}
-body.inner .btn.w:hover{color:#fff}
-/* section tones */
-body.inner .how-sec,body.inner .closing,body.inner .conn-sec{background:var(--paper)}
-body.inner .phero-v{background:var(--paper)}
-/* belief: light, typographic */
-body.inner .belief2{background:var(--paper);color:var(--ink)}
-body.inner .belief2::before{display:none}
-body.inner .belief2 .sx-k{color:var(--ink)}
-body.inner .bl-g{border-top-color:var(--line)}
-body.inner .bl-q blockquote{color:var(--ink);font-weight:400}
-body.inner .bl-q figcaption span,body.inner .bl-p,body.inner .bl-end{color:var(--ink-2)}
-body.inner .bl-p li{color:var(--ink);border-bottom-color:var(--line)}
+main *,main *::before,main *::after{border-radius:0!important}
+/* buttons inside the page: black rectangle, gradient arrow tile */
+main .btn{height:50px;padding:0 6px 0 22px;gap:14px}
+main .btn i{width:38px;height:38px}
+main .btn:hover{background:#000}
+/* belief: light lavender, homepage heading scale */
+.belief2{background:#f4ecf4;color:var(--ink)}
+.belief2::before{display:none}
+.belief2 .kicker{color:var(--muted)}
+.bl-g{border-top-color:rgba(14,14,16,.12)}
+.bl-q blockquote{color:var(--ink)}
+.bl-q figcaption span,.bl-p,.bl-end{color:var(--ink-2)}
+.bl-p li{color:var(--ink);border-bottom-color:rgba(14,14,16,.1)}
+.bl-p li span{background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* how we work: hairline columns */
-body.inner .how{gap:0;border-top:1px solid var(--ink)}
-body.inner .how li{background:none;padding:26px 26px 30px 0;border-right:1px solid var(--line)}
-body.inner .how li+li{padding-left:26px}
-body.inner .how li:last-child{border-right:0}
-body.inner .how li::after{display:none}
-body.inner .how h3{margin-top:18px;font-size:21px}
+.how{gap:0;border-top:1px solid var(--ink)}
+.how li{background:none;padding:26px 26px 30px 0;border-right:1px solid rgba(14,14,16,.1)}
+.how li+li{padding-left:26px}
+.how li:last-child{border-right:0}
+.how li::after{left:0;right:auto;width:56px}
+.how h3{margin-top:18px;font-size:21px}
 /* people */
-body.inner .pp{background:none;border:0;padding:0 0 18px}
-body.inner .pp:hover{transform:none;box-shadow:none;background:none}
-body.inner .pp .ph{background:var(--paper)}
-body.inner .pp .ph.nophoto{background:var(--paper)}
-body.inner .pp h3{margin-left:0}
-body.inner .pp .role{border:0;padding:0;margin:6px 0 0;letter-spacing:.12em;font-size:11.5px}
-body.inner .pp .em,body.inner .pp .bio,body.inner .pp .more{margin-left:0;margin-right:0}
-body.inner .pp .more i{border:0;width:16px;height:16px}
-body.inner .pp .more:hover i{background:none;color:var(--accent)}
-body.inner .pp .bio::after,body.inner .pp:hover .bio::after{background:linear-gradient(rgba(255,255,255,0),#fff)}
+.pp{background:none;border:0;padding:0 0 20px}
+.pp:hover{transform:none;box-shadow:none;background:none}
+.pp .ph{background:#f4ecf4}
+.pp .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--g-light);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease);z-index:2}
+.pp:hover .ph::after,.pp.open .ph::after{transform:scaleX(1)}
+.pp h3{margin:18px 0 0;font-size:20px;letter-spacing:-.015em}
+.pp .role,.pp:hover .role{display:block;margin:6px 0 0;padding:0;border:0;font-size:12px;letter-spacing:.12em;font-weight:500;background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pp .em{margin-left:0;margin-right:0}
+.pp .bio{margin-left:0;margin-right:0}
+.pp .bio::after,.pp:hover .bio::after{background:linear-gradient(rgba(255,255,255,0),#fff)}
+.pp .more{margin:14px 0 0;padding-bottom:4px;border-bottom:1px solid var(--ink);font-size:13.5px;gap:8px}
+.pp .more i{width:12px;height:12px;border:0}
+.pp .more i::before,.pp .more i::after{width:10px}
+.pp .more:hover{border-color:#c26aaa}
+.pp .more:hover i{background:none;color:#c26aaa}
 /* form */
-body.inner .cl-form{box-shadow:none;border:1px solid var(--line)}
-/* expertise: index of services */
-body.inner .svc-cards{gap:0;border-top:1px solid var(--ink)}
-body.inner .svc-cards li{border-bottom:1px solid var(--line)}
-body.inner .svc-cards li:not(:nth-child(3n)){border-right:1px solid var(--line)}
-body.inner .svc-cards a{background:none;min-height:190px;padding:24px 28px 28px}
-body.inner .svc-cards a::after{background:var(--ink)}
-body.inner .svc-cards a:hover{transform:none}
-body.inner .svc-cards .ar{border:0;width:auto;height:auto;top:24px;right:24px}
+.cl-form{box-shadow:none}
+/* expertise: service index */
+.svc-cards{gap:0;border-top:1px solid var(--ink)}
+.svc-cards li{border-bottom:1px solid rgba(14,14,16,.1)}
+.svc-cards li:not(:nth-child(3n)){border-right:1px solid rgba(14,14,16,.1)}
+.svc-cards a{background:none;min-height:190px;padding:24px 28px 28px}
+.svc-cards a:hover{transform:none}
+.svc-cards .ar{border:0;width:auto;height:auto;top:24px;right:24px}
 /* expertise: service blocks */
-body.inner .xs2 .xs2-g{border-top:0;background:linear-gradient(var(--line),var(--line)) var(--gut) 0/calc(100% - 2*var(--gut)) 1px no-repeat}
-body.inner .xs2:last-of-type .xs2-g{border-bottom:0}
-body.inner .xs2-more summary{padding:0 0 4px;border:0;border-bottom:1px solid var(--ink);gap:8px}
-body.inner .xs2-more summary:hover{background:none;color:var(--accent);border-color:var(--accent)}
-body.inner .xs2-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--ink)}
-body.inner .xs2-inc .xs2-tags li,body.inner .xs2-inc .xs2-tags li:last-child,body.inner .xs2:not(.alt):not(.dk) .xs2-tags li{display:block;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;font-size:15px;color:var(--ink-2)}
-body.inner .ways-g li{background:none;border:1px solid var(--line)}
-body.inner .ways-g li:hover{border-color:var(--ink);transform:none}
+.xs2 .xs2-g{border-top:0;background:linear-gradient(rgba(14,14,16,.1),rgba(14,14,16,.1)) var(--gut) 0/calc(100% - 2*var(--gut)) 1px no-repeat}
+.xs2:last-of-type .xs2-g{border-bottom:0}
+.xs2-n{background:var(--g-light);-webkit-background-clip:text;background-clip:text;color:transparent}
+.xs2-more summary{padding:0 0 4px;border:0;border-bottom:1px solid var(--ink);gap:8px}
+.xs2-more summary:hover{background:none;color:#9a4f9f;border-color:#9a4f9f}
+.xs2-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--ink)}
+.xs2-inc .xs2-tags li,.xs2-inc .xs2-tags li:last-child,.xs2:not(.alt):not(.dk) .xs2-tags li{display:block;background:none;border:0;border-bottom:1px solid rgba(14,14,16,.1);padding:12px 0;font-size:15px;color:var(--ink-2)}
+.ways-g li{background:none;border:1px solid rgba(14,14,16,.1)}
+.ways-g li:hover{border-color:var(--ink);transform:none}
 @media (max-width:900px){
- body.inner .how li,body.inner .how li+li{padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}
- body.inner .svc-cards li{border-right:0!important}
- body.inner .xs2-tags{grid-template-columns:1fr}
+ .how li,.how li+li{padding:22px 0;border-right:0;border-bottom:1px solid rgba(14,14,16,.1)}
+ .svc-cards li{border-right:0!important}
+ .xs2-tags{grid-template-columns:1fr}
 }
 @media (min-width:901px) and (max-width:1100px){
- body.inner .svc-cards li{border-right:0!important}
- body.inner .svc-cards li:nth-child(odd){border-right:1px solid var(--line)!important}
+ .svc-cards li{border-right:0!important}
+ .svc-cards li:nth-child(odd){border-right:1px solid rgba(14,14,16,.1)!important}
 }
 </style>
 </head>
-<body class="inner">
+<body>
 
 <header id="hdr" class="ink">
   <div class="wrap nav">
@@ -594,12 +589,12 @@ body.inner .ways-g li:hover{border-color:var(--ink);transform:none}
     <h1 class="rise">Our Story</h1>
     <div class="phero-r"><p class="phero-sub rise">Built on Trust.<br>Driven by <span class="gt">Possibilities.</span></p></div>
   </div>
-  <figure class="phero-v rv"><img src="../assets/v4/build-gable.jpg" alt="Gable of a new Auckland home with dark weatherboard cladding against a clear blue sky" style="object-position:50% 12%"></figure>
+  <figure class="phero-v rv"><img src="../assets/v3/cases/case1.jpg" alt="Exhibitors and visitors at a building industry expo in Auckland" style="object-position:50% 55%"></figure>
 </section>
 
 <section class="sec who2">
   <div class="wrap">
-    <div class="sx-k rv"><span class="sx-n">01</span>Who We Are</div>
+    <div class="kicker rv">Who We Are</div>
     <p class="who-lead rise">Since 2009, we’ve helped brands <span class="gt">connect across cultures</span>, making their message meaningful to the people they want to reach.</p>
     <div class="who-cols">
       <p class="rv">With roots and business connections in both China and New Zealand, we understand how language, values and local expectations shape the way people respond to a brand. We turn that understanding into culturally relevant stories, content and campaigns.</p>
@@ -615,8 +610,8 @@ body.inner .ways-g li:hover{border-color:var(--ink);transform:none}
 
 <section class="belief2" id="belief">
   <div class="wrap">
-    <div class="sx-k rv"><span class="sx-n">02</span>Our Belief</div>
-    <h2 class="bl-h rise">Trust Creates <span class="gt">Possibilities.</span></h2>
+    <div class="kicker rv">Our Belief</div>
+    <h2 class="h2 rise" style="margin-top:18px">Trust Creates <span class="it gt">Possibilities</span></h2>
     <div class="bl-g">
       <figure class="bl-q rv d1"><blockquote>“The true value of a brand lies in the trust it earns. And trust is where possibilities begin.”</blockquote><figcaption>Pauline Gao<span>Founder &amp; Managing Director, MultiMarketing</span></figcaption></figure>
       <div class="bl-p">
@@ -634,7 +629,7 @@ body.inner .ways-g li:hover{border-color:var(--ink);transform:none}
 
 <section class="sec team-pg" id="people">
   <div class="wrap">
-    <div class="sec-top"><div><div class="sx-k rv"><span class="sx-n">03</span>Our People</div><h2 class="h2 rise" style="margin-top:18px">The People Behind Every <span class="it gt">Connection</span></h2></div><p class="rv d1">A bilingual team in Auckland, working across strategy, account management, content, design and events.</p></div>
+    <div class="sec-top"><div><div class="kicker rv">Our People</div><h2 class="h2 rise" style="margin-top:18px">The People Behind Every <span class="it gt">Connection</span></h2></div><p class="rv d1">A bilingual team in Auckland, working across strategy, account management, content, design and events.</p></div>
     <ul class="crew">
       <li class="pp rv"><div class="ph"><img src="../assets/v3/team/pauline.jpg" alt="Pauline Gao" loading="lazy" style="object-position:50% 12%"></div><h3>Pauline Gao</h3><span class="role">Founder &amp; Managing Director</span><a class="em" href="mailto:pauline@multimarketing.co.nz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>pauline@multimarketing.co.nz</a><div class="bio" id="bio0"><div class="bio-in"><p>Pauline Gao is the Founder and Managing Director of MultiMarketing and Founder and Publisher of YIJU New Zealand. With over 17 years of entrepreneurial and brand-building experience, she specialises in brand strategy, cross-cultural marketing and market development, with deep expertise across New Zealand’s property, construction and wider business sectors.</p><p>Combining commercial insight, strategic thinking and established industry relationships, Pauline helps businesses build trusted brands, strengthen their market presence and unlock new opportunities across New Zealand and China. Her approach is guided by a fundamental belief: trust is the foundation of brand value and the starting point for new possibilities.</p></div></div><button class="more" type="button" aria-expanded="false" aria-controls="bio0"><span>Read full bio</span><i aria-hidden="true"></i></button></li>
       <li class="pp rv d1"><div class="ph"><img src="../assets/v3/team/pat.jpg" alt="Patrick English" loading="lazy" style="object-position:50% 20%"></div><h3>Patrick English</h3><span class="role">CEO</span><a class="em" href="mailto:pat@multimarketing.co.nz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>pat@multimarketing.co.nz</a><div class="bio" id="bio1"><div class="bio-in"><p>Patrick English is Chief Executive of MultiMarketing and YIJU. He brings over 30 years’ experience in trade and government relations and served as New Zealand’s Consul-General in Guangzhou and founding Executive Director of the NZ China Council. He leads NZCBIA’s construction sector report programme and annual trade missions to China.</p></div></div><button class="more" type="button" aria-expanded="false" aria-controls="bio1"><span>Read full bio</span><i aria-hidden="true"></i></button></li>
@@ -654,7 +649,7 @@ body.inner .ways-g li:hover{border-color:var(--ink);transform:none}
 
 <section class="sec how-sec">
   <div class="wrap">
-    <div class="sec-top"><div><div class="sx-k rv"><span class="sx-n">04</span>How We Work</div><h2 class="h2 rise" style="margin-top:18px">Four Steps, <span class="it gt">Every Time</span></h2></div></div>
+    <div class="sec-top"><div><div class="kicker rv">How We Work</div><h2 class="h2 rise" style="margin-top:18px">Four Steps, <span class="it gt">Every Time</span></h2></div></div>
     <ol class="how"><li class="rv"><span class="n">01</span><h3>Understand</h3><p>Start with your objectives, audience and current position.</p></li><li class="rv d1"><span class="n">02</span><h3>Plan</h3><p>Agree the scope, responsibilities and measures.</p></li><li class="rv d2"><span class="n">03</span><h3>Deliver</h3><p>Coordinate the content, channels and people involved.</p></li><li class="rv d3"><span class="n">04</span><h3>Review</h3><p>Assess progress and decide the next step.</p></li></ol>
     <div class="how-foot rv"><a class="btn" href="/our-work">See Our Work <i><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
   </div>
