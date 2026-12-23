@@ -500,8 +500,80 @@ body.menu-open header .logo img{filter:invert(1)}
 .bl-end{color:rgba(255,255,255,.72)}
 @media (max-width:900px){.who-cols,.bl-g{grid-template-columns:1fr}.who-facts{grid-template-columns:1fr;gap:0}.who-facts li{padding:18px 0 22px}.who-facts span{margin-top:8px}}
 </style>
+<style id="sharp">
+:root{--paper:#f4f3ef;--accent:#312783}
+body.inner *,body.inner *::before,body.inner *::after{border-radius:0!important}
+body.inner{background:#fff}
+/* gradient text -> solid */
+body.inner .gt,body.inner .sx-k .sx-n,body.inner .who-facts b,body.inner .how .n,body.inner .pp .ini,body.inner .bl-p li span,body.inner .xs2-n{background:none!important;-webkit-text-fill-color:currentColor;color:var(--accent)}
+body.inner .who-facts b{color:var(--ink)}
+body.inner .how .n{font-family:inherit;font-size:14px;letter-spacing:.14em;font-weight:500}
+/* buttons: flat rectangles, no gradient discs */
+body.inner .btn{height:48px;padding:0 22px;gap:12px}
+body.inner .btn i{width:auto;height:auto;background:none}
+body.inner .btn i svg{stroke:currentColor}
+body.inner .btn:hover{background:var(--accent);color:#fff}
+body.inner .btn.w:hover{color:#fff}
+/* section tones */
+body.inner .how-sec,body.inner .closing,body.inner .conn-sec{background:var(--paper)}
+body.inner .phero-v{background:var(--paper)}
+/* belief: light, typographic */
+body.inner .belief2{background:var(--paper);color:var(--ink)}
+body.inner .belief2::before{display:none}
+body.inner .belief2 .sx-k{color:var(--ink)}
+body.inner .bl-g{border-top-color:var(--line)}
+body.inner .bl-q blockquote{color:var(--ink);font-weight:400}
+body.inner .bl-q figcaption span,body.inner .bl-p,body.inner .bl-end{color:var(--ink-2)}
+body.inner .bl-p li{color:var(--ink);border-bottom-color:var(--line)}
+/* how we work: hairline columns */
+body.inner .how{gap:0;border-top:1px solid var(--ink)}
+body.inner .how li{background:none;padding:26px 26px 30px 0;border-right:1px solid var(--line)}
+body.inner .how li+li{padding-left:26px}
+body.inner .how li:last-child{border-right:0}
+body.inner .how li::after{display:none}
+body.inner .how h3{margin-top:18px;font-size:21px}
+/* people */
+body.inner .pp{background:none;border:0;padding:0 0 18px}
+body.inner .pp:hover{transform:none;box-shadow:none;background:none}
+body.inner .pp .ph{background:var(--paper)}
+body.inner .pp .ph.nophoto{background:var(--paper)}
+body.inner .pp h3{margin-left:0}
+body.inner .pp .role{border:0;padding:0;margin:6px 0 0;letter-spacing:.12em;font-size:11.5px}
+body.inner .pp .em,body.inner .pp .bio,body.inner .pp .more{margin-left:0;margin-right:0}
+body.inner .pp .more i{border:0;width:16px;height:16px}
+body.inner .pp .more:hover i{background:none;color:var(--accent)}
+body.inner .pp .bio::after,body.inner .pp:hover .bio::after{background:linear-gradient(rgba(255,255,255,0),#fff)}
+/* form */
+body.inner .cl-form{box-shadow:none;border:1px solid var(--line)}
+/* expertise: index of services */
+body.inner .svc-cards{gap:0;border-top:1px solid var(--ink)}
+body.inner .svc-cards li{border-bottom:1px solid var(--line)}
+body.inner .svc-cards li:not(:nth-child(3n)){border-right:1px solid var(--line)}
+body.inner .svc-cards a{background:none;min-height:190px;padding:24px 28px 28px}
+body.inner .svc-cards a::after{background:var(--ink)}
+body.inner .svc-cards a:hover{transform:none}
+body.inner .svc-cards .ar{border:0;width:auto;height:auto;top:24px;right:24px}
+/* expertise: service blocks */
+body.inner .xs2 .xs2-g{border-top:0;background:linear-gradient(var(--line),var(--line)) var(--gut) 0/calc(100% - 2*var(--gut)) 1px no-repeat}
+body.inner .xs2:last-of-type .xs2-g{border-bottom:0}
+body.inner .xs2-more summary{padding:0 0 4px;border:0;border-bottom:1px solid var(--ink);gap:8px}
+body.inner .xs2-more summary:hover{background:none;color:var(--accent);border-color:var(--accent)}
+body.inner .xs2-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--ink)}
+body.inner .xs2-inc .xs2-tags li,body.inner .xs2-inc .xs2-tags li:last-child,body.inner .xs2:not(.alt):not(.dk) .xs2-tags li{display:block;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;font-size:15px;color:var(--ink-2)}
+body.inner .ways-g li{background:none;border:1px solid var(--line)}
+body.inner .ways-g li:hover{border-color:var(--ink);transform:none}
+@media (max-width:900px){
+ body.inner .how li,body.inner .how li+li{padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}
+ body.inner .svc-cards li{border-right:0!important}
+ body.inner .xs2-tags{grid-template-columns:1fr}
+}
+@media (min-width:901px) and (max-width:1100px){
+ body.inner .svc-cards li{border-right:0!important}
+ body.inner .svc-cards li:nth-child(odd){border-right:1px solid var(--line)!important}
+}
+</style>
 </head>
-<body>
+<body class="inner">
 
 <header id="hdr" class="ink">
   <div class="wrap nav">
@@ -541,7 +613,7 @@ body.menu-open header .logo img{filter:invert(1)}
   </div>
 </section>
 
-<section class="belief2 dark" id="belief">
+<section class="belief2" id="belief">
   <div class="wrap">
     <div class="sx-k rv"><span class="sx-n">02</span>Our Belief</div>
     <h2 class="bl-h rise">Trust Creates <span class="gt">Possibilities.</span></h2>
