@@ -8,8 +8,8 @@
 <meta name="description" content="Partner with MultiMarketing: bring your specialist expertise, support your clients in New Zealand, or build opportunities together.">
 <meta property="og:title" content="MultiMarketing — Trust Creates Possibilities">
 <meta property="og:description" content="Cross-cultural marketing bridging New Zealand and China since 2009.">
-<link rel="alternate" hreflang="en" href="index.html">
-<link rel="alternate" hreflang="zh-Hans" href="zh.html">
+<link rel="alternate" hreflang="en" href="grow-with-us.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh/grow-with-us.html">
 <link rel="preload" href="../assets/v3/fonts/general-sans-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/v3/fonts/general-sans-500.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'General Sans';src:url('../assets/v3/fonts/general-sans-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'General Sans';src:url('../assets/v3/fonts/general-sans-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:'General Sans';src:url('../assets/v3/fonts/general-sans-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
 /* our story */
 .page-hero{background:linear-gradient(180deg,#f1ecf5 0%,#f8f5f9 65%,#fff 100%);color:var(--ink);padding:clamp(170px,17vw,230px) 0 clamp(60px,6vw,90px)}
@@ -750,7 +750,22 @@ main .pp .ph{border-radius:18px!important;overflow:hidden}
  .svc-cards li:nth-child(odd){border-right:1px solid rgba(14,14,16,.1)!important}
 }
 </style>
-</head>
+<style id="m-fix">
+.lang-l{display:inline-flex;align-items:center;justify-content:center;height:42px;min-width:42px;padding:0 14px;border-radius:999px;border:1px solid currentColor;font-size:13.5px;font-weight:500;opacity:.9;white-space:nowrap;transition:opacity .3s}
+.lang-l:hover{opacity:1}
+@media (max-width:760px){
+  footer{padding-bottom:64px}
+  .lang-l{padding:0 11px;font-size:13px}
+  .svc-cards h3,.svc-cards p{max-width:none}
+  .svc-cards li{border-right:0!important}
+  .svc-cards a{min-height:0;padding:22px 0 24px}
+  .svc-cards .ar{right:0}
+  .cn-nav{grid-template-columns:minmax(0,1fr)}
+  .cn-nav li+li{border-top:1px solid var(--line)}
+  .cn-nav li a,.cn-nav li+li a{flex-direction:row;align-items:center;gap:14px;padding:16px 0;border-left:0}
+  .cn-nav b{flex:1;font-size:17px}
+}
+</style></head>
 <body>
 
 <header id="hdr" class="ink">
@@ -760,7 +775,7 @@ main .pp .ph{border-radius:18px!important;overflow:hidden}
     <div class="nav-r">
       <button class="sbtn" id="openSearch" aria-label="Search the site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
       <a class="btn" href="lets-connect.html">Let’s Connect <i><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
-      <button class="burger" id="burger" aria-label="Open menu"><b></b><b></b></button>
+      <a class="lang-l" href="zh/grow-with-us.html" hreflang="zh-Hans" lang="zh-Hans" aria-label="中文版">中文</a><button class="burger" id="burger" aria-label="Open menu"><b></b><b></b></button>
     </div>
   </div>
 </header>
